@@ -1,6 +1,6 @@
 # The concepts in the valuenetwork/valueaccounting app are based on REA
 
-REA stands for Resource, Events and Agents. You can read about it on its [Wikipedia page](http://en.wikipedia.org/wiki/Resources,_events,_agents_(accounting_model)) and on the [inventor's website](https://www.msu.edu/~mccarth4/).
+REA stands for Resource, Events and Agents. You can read about it on the [inventor's website](https://www.msu.edu/~mccarth4/).
 
 REA was originally designed in 1982 for internal accounting in a single company. However, in the 1990's it was expanded to cover economic interactions among many companies, first in supply chains, and now in value systems.
 
