@@ -2,9 +2,9 @@
 
 REA stands for Resource, Events and Agents. You can read about it on the [inventor's website](https://www.msu.edu/~mccarth4/).
 
-REA was originally designed in 1982 for internal accounting in a single company. However, in the 1990's it was expanded to cover economic interactions among many companies, first in supply chains, and now in value systems.
+REA was originally designed in 1982 for internal accounting in a single company. However, in the 1990's it was expanded to cover economic interactions among many companies, first in supply chains, and now in value networks.
 
-This page is a bare beginning of documenting the REA concepts, how they are used in the valueaccounting app, and how they are applied by real value networks like SENSORICA.
+This page is a bare beginning of documenting the REA concepts, how they are used in the valuenetwork [valueaccounting app](https://github.com/bhaugen/valuenetwork/tree/master/valuenetwork/valueaccounting), and how they are applied by real value networks like SENSORICA.
 
 We will first deal with the three levels on which the REA model works: Types, Plans and Events.  The reason for starting here is to discuss names for these concepts.  The REA names are often too abstract for normal people, so we need some feedback from prospective users (e.g. SENSORICA members, although anybody else is welcome to join by raising issues on this github project).
 
