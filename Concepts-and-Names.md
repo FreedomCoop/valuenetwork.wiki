@@ -1,4 +1,4 @@
-# The concepts in the valuenetwork/valueaccounting app are based on REA
+The concepts in the valuenetwork/valueaccounting app are based on REA
 
 REA stands for Resource, Events and Agents. You can read about it on the [inventor's website](https://www.msu.edu/~mccarth4/).
 
