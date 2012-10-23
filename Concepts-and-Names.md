@@ -20,6 +20,6 @@ An Economic Resource is an instance of a type: for example, one tangible sensor.
 
 An Economic Event is a change in the quantity or ownership of an Economic Resource performed by Economic Agents (for example, the production or sale of a SENSORICA sensor).  Each of those events would be defined by an Event Type (production or sale).
 
-The Plans level contains Commitments, which are promises for events that have not happened.  The Plans level would contain schedules, orders, etc.
+The Plans level contains Commitments, which are promises for events that have not happened.  The Plans level will also contain schedules, orders, etc.
 
 So, do you understand the concepts?  If not, please raise questions.  If so, please suggest names that would make sense to you (or respond that you are ok with the abstract names).
