@@ -26,4 +26,4 @@ So, do you understand the concepts?  If not, please raise questions.  If so, ple
 
 To help you think about it, here is a version of the upcoming user interface for maintaining Extended Bills using the abstract names.  Does it communicate to you?
 
-![xbill](https://raw.github.com/bhaugen/valuenetwork/master/valuenetwork/site_media/media/photos/edit_xbill.png)
+![edit xbill](https://raw.github.com/bhaugen/valuenetwork/master/valuenetwork/site_media/media/photos/edit_xbill.png)
