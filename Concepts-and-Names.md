@@ -1,4 +1,4 @@
-The concepts in the valuenetwork [valueaccounting app](https://github.com/bhaugen/valuenetwork/tree/master/valuenetwork/valueaccounting) are based on the REA economic model.
+The concepts in the valuenetwork [valueaccounting app](https://github.com/bhaugen/valuenetwork/tree/master/valuenetwork/valueaccounting/models.py) are based on the REA economic model.
 
 REA stands for Resource, Events and Agents. You can read about it on the [inventor's website](https://www.msu.edu/~mccarth4/).
 
