@@ -12,7 +12,7 @@ Here's an overview of the REA levels:
 
 ![REA levels](https://raw.github.com/bhaugen/valuenetwork/master/valuenetwork/site_media/media/photos/rea_levels.png)
 
-All of those levels and their relationships are necessary, but the names may be confusing.
+All of those levels and their relationships are necessary, but the names may not communicate.
 
 Economic Resource Types are definitions of resources.  For example, the definition of a product, like the definition of a SENSORICA sensor.
 
