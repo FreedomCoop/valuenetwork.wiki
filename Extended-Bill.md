@@ -10,4 +10,4 @@ For example:
 
 Extended bills can also extend into other networks and organizations to provide a structure for whole supply chains.
 
-For planning, a [dependent demand](http://hillside.net/plop/plop97/Proceedings/haugen.pdf) explosion algorithm reads the extended bill and creates production schedules with material, labor and equipment requirements.
+For planning, a [dependent demand explosion algorithm](http://hillside.net/plop/plop97/Proceedings/haugen.pdf) reads the extended bill and creates production schedules with material, labor and equipment requirements.
