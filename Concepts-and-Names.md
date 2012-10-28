@@ -26,6 +26,8 @@ So, do you understand the concepts?  If not, please raise questions.  If so, ple
 
 To help you think about it, here is a version of the upcoming user interface for maintaining Extended Bills using the abstract names.  Does it communicate to you?
 
+_(And by the way, the Extended Bill might need a new name, too...)_
+
 ![edit xbill](https://raw.github.com/bhaugen/valuenetwork/master/valuenetwork/site_media/media/photos/edit_xbill.png)
 
 The Extended Bill is a structure that lives at the Type level.  When SENSORICA gets a commitment from a customer for product delivery, the Extended Bill will be used to generate manufacturing process schedules, commitments that members can take for making the required products, requirements to suppliers for the required components, etc.
