@@ -1,1 +1,6 @@
-Welcome to the valuenetwork wiki!
+Home page content to come.
+
+In the meantime:
+
+[Concepts] (Concepts and Names)
+[Recipe](Recipes)
