@@ -22,3 +22,5 @@ Another angle on value streams is that they have ripples, like throwing a rock i
 Along the streams live people.  And here the analogy breaks down.  One person may interact with the streams at many points: as a source of ideas, as a creator of value, as a person to be notified when a need appears for their particular abilities, or when something they requested becomes available from the network, or when a ripple effects them.  (All this makes clear that it is a stream of bits, not of water.)
 
 The value accounting software will also contain something like [IFTTT](https://ifttt.com/) (If This Then That) internally, and could also be used by IFTTT externally.  Internally, the system will use Event-Condition-Action-Rules, where when an event occurs in a condition (for example, a material shortage in a manufacturing process), the system will follow a rule set up by the people responsible for the process (for example, select a substitute if available, or notify the responsible people for human judgment).
+
+Value streams could also connect value networks with each other.  If they do, you could start to think of value streams as an **economic nervous system**.
