@@ -6,4 +6,4 @@ In the meantime:
 
 [Recipe](Recipes)
 
-[Value Streams](Value Streams)
+[Value-Streams](Value Streams)
