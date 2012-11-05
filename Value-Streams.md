@@ -15,6 +15,8 @@ Then the products and services to fill the demands travel downstream.  And the r
 Here's an example from the SENSORICA value system:
 ![value network diagram with streams](https://raw.github.com/bhaugen/valuenetwork/master/valuenetwork/site_media/media/photos/value_network.png)
 
+_Miriam Nansunga wants a Mosquito Scientific Instrument System.  Her desire floats back along the network until it hits Jonathan Olesik who will make the products in the system.  Jonathan needs Tiberius Brastaviceanu to do some experimental work on of the products before he makes it.  Then the products travel along the network to Miriam, who pays for them.  The payment is distributed back along the network to all of the people who contributed to the products._
+
 Another angle on value streams is that they have ripples, like throwing a rock into a pool. When a new or changed event happens downstream (like a new idea or need or desire), it will have ripple effects downstream, following the nodes in the network.  When something happens upstream, like a material shortage or energy outage, it will have ripple effects upstream.  
 
 Along the streams live people.  And here the analogy breaks down.  One person may interact with the streams at many points: as a source of ideas, as a creator of value, as a person to be notified when a need appears for their particular abilities, or when something they requested becomes available from the network, or when a ripple effects them.  (All this makes clear that it is a stream of bits, not of water.)
