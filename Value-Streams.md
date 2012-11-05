@@ -8,7 +8,7 @@ If you think of a value network as a river system (although the analogy breaks d
 
 ![river system](http://www.pacificislandtravel.com/nature_gallery/geomorpohology3.gif)
 
-Needs, wants and ideas of what-could-be rise up from the delta and ripple upstream through layers of value creators.  If the demand can be met by a defined process, the value accounting system will explode through the recipes and schedule the work that will fill the demand.  If it's a new idea, a group will need to organize to design a way to do it, and the group will include whoever came up with the idea.
+Needs, wants and ideas of what-could-be rise up from the delta like jazz and ripple upstream through layers of value creators.  If the demand can be met by a defined process, the value accounting system will explode through the recipes and schedule the work that will fill the demand.  If it's a new idea, a group will need to organize to design a way to do it, and the group will include whoever came up with the idea.
 
 Then the products and services to fill the demands travel downstream.  And the returns (money or other compensation of value) streams back through the network to the contributors of value.
 
