@@ -2,8 +2,8 @@ Home page content to come.
 
 In the meantime:
 
-[Concepts] (Concepts and Names)
+[Concepts] (https://github.com/bhaugen/valuenetwork/wiki/Concepts-and-Names)
 
-[Recipe](Recipes)
+[Recipes](https://github.com/bhaugen/valuenetwork/wiki/Recipes)
 
-[Value Streams](Value Streams)
+[Value Streams](https://github.com/bhaugen/valuenetwork/wiki/Value-Streams)
