@@ -30,6 +30,8 @@ Recipes combine a lot of the concepts.
 
 ![recipe](https://raw.github.com/valnet/valuenetwork/master/valuenetwork/site_media/media/photos/xbill2.png)
 
-A Recipe is a structure that lives at the Type level.  When SENSORICA gets a commitment from a customer for product delivery, the Recipe will be used to generate manufacturing process schedules, commitments that members can take for making the required products, requirements to suppliers for the required components, etc.
+A Recipe is a structure that lives at the Type level. If you are familiar with ERP systems, a Recipe is like a combined Bill of Material and Routing.
+
+When SENSORICA gets a commitment from a customer for product delivery, the Recipe will be used to generate manufacturing process schedules, commitments that members can take for making the required products, requirements to suppliers for the required components, etc.
 
 Then the participants will perform the actual manufacturing events, which will produce the products for the customer.
