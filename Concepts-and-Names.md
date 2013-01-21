@@ -26,9 +26,7 @@ The Plans level contains Commitments, which are promises for events that have no
 
 Processes straddle the boundary between the Plan and Event levels.  On the Plan level, they have input and output Commitments.  On the Event level, they have input and output Events.
 
-So, do you understand the concepts?  If not, please raise questions.  If so, please suggest names that would make sense to you (or respond that you are ok with the abstract names).
-
-To help you think about it, here is the user interface for Recipes using the abstract names.  Does it communicate to you?
+Recipes combine a lot of the concepts. 
 
 ![recipe](https://raw.github.com/valnet/valuenetwork/master/valuenetwork/site_media/media/photos/xbill2.png)
 
