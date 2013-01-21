@@ -2,7 +2,7 @@ Home page content to come.
 
 In the meantime:
 
-[Concepts] (https://github.com/valnet/valuenetwork/wiki/Concepts-and-Names)
+[Concepts] (https://github.com/valnet/valuenetwork/wiki/Concepts)
 
 [Recipes](https://github.com/valnet/valuenetwork/wiki/Recipes)
 
