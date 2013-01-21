@@ -10,7 +10,7 @@ We will first deal with the three levels on which the REA model works: Types, Pl
 
 Here's an overview of the REA levels:
 
-![REA levels](https://raw.github.com/bhaugen/valuenetwork/master/valuenetwork/site_media/media/photos/rea_levels.png)
+![REA levels](https://raw.github.com/valnet/valuenetwork/master/valuenetwork/site_media/media/photos/rea_levels.png)
 
 All of those levels and their relationships are necessary, but the names may not communicate.
 
