@@ -28,9 +28,9 @@ Processes straddle the boundary between the Plan and Event levels.  On the Plan 
 
 So, do you understand the concepts?  If not, please raise questions.  If so, please suggest names that would make sense to you (or respond that you are ok with the abstract names).
 
-To help you think about it, here is a version of the upcoming user interface for maintaining Recipes using the abstract names.  Does it communicate to you?
+To help you think about it, here is the user interface for Recipes using the abstract names.  Does it communicate to you?
 
-![edit xbill](https://raw.github.com/bhaugen/valuenetwork/master/valuenetwork/site_media/media/photos/edit_xbill.png)
+![recipe](https://raw.github.com/valnet/valuenetwork/master/valuenetwork/site_media/media/photos/xbill2.png)
 
 A Recipe is a structure that lives at the Type level.  When SENSORICA gets a commitment from a customer for product delivery, the Recipe will be used to generate manufacturing process schedules, commitments that members can take for making the required products, requirements to suppliers for the required components, etc.
 
