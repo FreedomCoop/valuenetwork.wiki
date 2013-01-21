@@ -16,6 +16,8 @@ All of those levels and their relationships are necessary, but the names may not
 
 Economic Resource Types are definitions of resources.  For example, the definition of a product, like the definition of a SENSORICA sensor.
 
+Projects are a SENSORICA addition to the concepts.  A Project is a context for Process Types all of their connections (Resource Types, Processes, Events).  In other words, a Project is a context in which things are defined, planned and happen.
+
 An Economic Resource is an instance of a type: for example, one tangible sensor.
 
 An Economic Event is a change in the quantity or ownership of an Economic Resource performed by Economic Agents (for example, the production or sale of a SENSORICA sensor).  Each of those events would be defined by an Event Type (production or sale).
@@ -26,9 +28,7 @@ Processes straddle the boundary between the Plan and Event levels.  On the Plan 
 
 So, do you understand the concepts?  If not, please raise questions.  If so, please suggest names that would make sense to you (or respond that you are ok with the abstract names).
 
-To help you think about it, here is a version of the upcoming user interface for maintaining Extended Bills using the abstract names.  Does it communicate to you?
-
-_(And by the way, the Extended Bill might need a new name, too...)_ **Update: it has been renamed [Recipe](Recipes).**
+To help you think about it, here is a version of the upcoming user interface for maintaining Recipes using the abstract names.  Does it communicate to you?
 
 ![edit xbill](https://raw.github.com/bhaugen/valuenetwork/master/valuenetwork/site_media/media/photos/edit_xbill.png)
 
