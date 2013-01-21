@@ -6,7 +6,7 @@ REA was originally designed in 1982 for internal accounting in a single company.
 
 This wiki page is a bare beginning of documenting the REA concepts, how they are used in the valueaccounting app, and how they are applied by real value networks like SENSORICA.
 
-We will first deal with the three levels on which the REA model works: Types, Plans and Events.  The reason for starting here is to discuss names for these concepts.  The REA names are often too abstract for normal people, so we need some feedback from prospective users (e.g. SENSORICA members, although anybody else is welcome to join by raising issues on this github project).
+We will first deal with the three levels on which the REA model works: Types, Plans and Events. 
 
 Here's an overview of the REA levels, as used in the Value Network software:
 
@@ -18,7 +18,7 @@ Economic Resource Types are definitions of resources.  For example, the definiti
 
 Projects are a SENSORICA addition to the concepts.  A Project is a context for Process Types all of their connections (Resource Types, Processes, Events).  In other words, a Project is a context in which things are defined, planned and happen.
 
-An Economic Resource is an instance of a type: for example, one tangible sensor.
+An Economic Resource is an instance of a type: for example, one usable, tangible sensor.
 
 An Economic Event is a change in the quantity or ownership of an Economic Resource performed by Economic Agents (for example, the production or sale of a SENSORICA sensor).  Each of those events would be defined by an Event Type (production or sale).
 
