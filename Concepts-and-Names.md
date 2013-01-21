@@ -8,7 +8,7 @@ This wiki page is a bare beginning of documenting the REA concepts, how they are
 
 We will first deal with the three levels on which the REA model works: Types, Plans and Events.  The reason for starting here is to discuss names for these concepts.  The REA names are often too abstract for normal people, so we need some feedback from prospective users (e.g. SENSORICA members, although anybody else is welcome to join by raising issues on this github project).
 
-Here's an overview of the REA levels:
+Here's an overview of the REA levels, as used in the Value Network software:
 
 ![REA levels](https://raw.github.com/valnet/valuenetwork/master/valuenetwork/site_media/media/photos/rea_levels.png)
 
