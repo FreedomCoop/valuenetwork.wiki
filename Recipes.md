@@ -6,7 +6,7 @@ They are also recursive structures. In other words, if an input component has re
 
 For example:
 
-![xbill example](https://raw.github.com/bhaugen/valuenetwork/master/valuenetwork/site_media/media/photos/xbill2.png)
+![xbill example](https://raw.github.com/valnet/valuenetwork/master/valuenetwork/site_media/media/photos/xbill2.png)
 
 Recipes can also extend into other networks and organizations to provide a structure for whole supply chains.
 
