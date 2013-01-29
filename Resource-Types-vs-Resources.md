@@ -12,7 +12,9 @@ If SENSORICA's products have serial numbers, then "Mosquito Sensor" could a Reso
 
 Usually Resources would only be instantiated if they are inventoried: that is, if they exist physically and tangibly somewhere.
 
-Some Resources may never be instantiated: for example Types of Work, measured in hours.  The hours come and go.  You could put them on a calendar, but they are still difficult to put your hands on.  The same goes for any other Resource that is measured in time: for example, tool, equipment or facility use measured in hours.
+Some Resources may never be instantiated: for example Types of Work, measured in hours.  The hours come and go.  You could add them to a calendar, but then would you subtract them from the calendar when used? You would more likely want to mark them "busy" on the future calendar when they are scheduled to be used. The same goes for any other Resource that is measured in time: for example, tool, equipment or facility use measured in hours.
+
+_(Note: the Value Network software does not now allocate calendar times to processes.  It may in the future, but that will depend on some benefit from doing so that is more valuable than the work expended in developing the feature.)_
 
 Money is a Resource Type that might be instantiated as the balance of a bank account.  Or in a pile of cash.  Or in a number in a database.
 
