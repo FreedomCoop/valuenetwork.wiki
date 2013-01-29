@@ -16,5 +16,5 @@ Money is a Resource Type that might be instantiated as the balance of a bank acc
 
 Some Resources may never be instantiated: for example Types of Work, measured in hours.  The hours come and go.  You could add them to a calendar, but then would you subtract them from the calendar when used? You would more likely want to mark them "busy" on the future calendar when they are scheduled to be used. The same goes for any other Resource that is measured in time: for example, tool, equipment or facility use measured in hours.
 
-_(Note: the Value Network software does not now allocate calendar times to processes.  It may in the future, but that will depend on some benefit from doing so that is more valuable than the work expended in developing the feature.)_
+_(Note: the Value Network software does not now allocate calendar times to processes.  It may do so in the future, but that will depend on some benefit from doing so that is more valuable than the work expended in developing the feature.)_
 
