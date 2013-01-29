@@ -9,9 +9,7 @@ This wiki page is a bare beginning of documenting the REA concepts, how they are
 We will first deal with the three levels on which the REA model works: Types, Plans and Events. 
 
 Here's an overview of the REA levels, as used in the Value Network software:
-
 ![REA levels](https://raw.github.com/valnet/valuenetwork/master/valuenetwork/site_media/media/photos/rea_levels.png)
-
 All of those levels and their relationships are necessary, but the names may not communicate.
 
 Economic Resource Types are definitions of resources.  For example, the definition of a product, like the definition of a SENSORICA sensor.
