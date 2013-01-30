@@ -10,11 +10,10 @@ For example, "Room 101" might be a Resource belonging to a Resource Type called 
 
 If SENSORICA's products have serial numbers, then "Mosquito Sensor" could a Resource Type, and "Mosquito Sensor 1003" would be a Resource of that Type. And "Mosquito Sensor 1004" would be another, etc.
 
-Usually Resources would only be instantiated if they are inventoried: that is, if they exist physically and tangibly somewhere.
+Usually Resources would only be instantiated if they are inventoried: and usually, that is if they exist physically and tangibly somewhere.
 
-Money is a Resource Type that might be instantiated as the balance of a bank account.  Or in a pile of cash.  Or in a number in a database.
+Money is one exception: a Resource Type that might be instantiated in a pile of cash, but more often as the balance of a bank account or a number in a database.
 
 Some Resources may never be instantiated: for example Types of Work, measured in hours.  The hours come and go.  You could add them to a calendar, but then would you subtract them from the calendar when used? You would more likely want to mark them "busy" on the future calendar when they are scheduled to be used. The same goes for any other Resource that is measured in time: for example, tool, equipment or facility use measured in hours.
 
 _(Note: the Value Network software does not now allocate calendar times to processes.  It may do so in the future, but that will depend on some benefit more valuable than the work expended in developing the feature.)_
-
