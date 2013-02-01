@@ -7,3 +7,5 @@ In the meantime:
 [Recipes](https://github.com/valnet/valuenetwork/wiki/Recipes)
 
 [Value Streams](https://github.com/valnet/valuenetwork/wiki/Value-Streams)
+
+[Resource Types vs Resources](Resource-Types-vs-Resources)
