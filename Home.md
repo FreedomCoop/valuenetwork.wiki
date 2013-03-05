@@ -10,4 +10,4 @@ In the meantime:
 
 [Resource Types vs Resources](Resource-Types-vs-Resources)
 
-[Links](Links)
+[Links](https://github.com/valnet/valuenetwork/wiki/Links)
