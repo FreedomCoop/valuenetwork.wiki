@@ -2,7 +2,7 @@
 
 A Resource is an instance of a Resource Type.
 
-The Resource Type is the definition of all of the Resources that belong to that Type.  In programmer-speak, a Resource Type is like a class, and Resources are like objects of the class.
+The Resource Type is the definition of all of the Resources that belong to that Type.  In programmer-speak, a Resource Type is like a class, and Resources are like objects of the class. Or if you are familiar with ERP systems, a Resource Type is like a Product Master or Item Master, and resources are like Inventory Items. Or in books, an ISBN (International Standard Book Number) is the ID of a Resource Type, and all of the individual books with that ISBN are Resources.
 
 For example, "Room 101" might be a Resource belonging to a Resource Type called "Room" or "Space" or "Facility".
 
