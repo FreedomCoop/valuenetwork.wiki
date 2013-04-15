@@ -4,7 +4,7 @@ This page is under discussion.
 * Plan R&D Effort (might need to create generic recipe for this)
 * Coordinate Immediate Work
 * Log R&D Work 
-* Log Design Work (or second deliverable)
+* Log Design Work 
 
 ### Second deliverable:
 * Log Non-production Work
