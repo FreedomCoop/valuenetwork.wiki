@@ -19,9 +19,7 @@ From Duality, REA can generate all of the standard accounting reports and a lot 
 And different financial reports can be generated for any agent in the network, from that agent's viewpoint.
 
 The other levels of the REA ontology are similarly flexible and configurable:
-
 ![REA levels](https://raw.github.com/valnet/valuenetwork/master/valuenetwork/site_media/media/photos/rea_levels.png)
-
 The Type level represents policies and knowledge.  The Type objects are the main places where each network can configure the core concepts to fit their desires.  The Plan level represents schedules and promises.  The event level represents what really happened.
 
 And many different user interfaces, reports, and visualizations can sit on top of the core.
