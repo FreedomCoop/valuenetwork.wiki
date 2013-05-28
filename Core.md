@@ -14,6 +14,8 @@ They form an economic network, where resources flow from agent to agent via even
 
 A key concept in REA is Duality, which means that one event wants a requiting event: in other words, give and take.  REA uses an abstract word for this relationship in order to make the meaning configurable. The giving and the taking do not need to happen at the same time, or in the same transaction.  And they can have any logic that a network wants: payment in money, swap, earn credits, earn reputation points, share with the commons, whatever.
 
+SENSORICA's version of give and take will use a Value Equation to distribute income according to contributions. At this stage, the software has a [working demo](http://valnet.webfactional.com/accounting/value/2/) of a value equation. The real thing will emerge later.
+
 From Duality, REA can generate all of the standard accounting reports and a lot more, without anybody needing to enter debits and credits or account numbers.
 
 And different financial reports can be generated for any agent in the network, from that agent's viewpoint.
