@@ -1,4 +1,4 @@
-The software has a core that would be suitable not only for many different kinds of value networks, but also for other types of economic networks: for example, supply chains, joint ventures, and internal business collaboration networks.
+The software has a core that would be suitable not only for many different kinds of value networks, but also for other types of economic networks: for example, supply chains, joint ventures, and business collaboration networks: for example, those described by Verna Allee: [Cisco customer support value network](http://valuenetworksandcollaboration.com/examples/ciscocustomersupport.html).
 
 Then it has a user interface that was designed in a feedback loop in collaboration with [SENSORICA](http://www.sensorica.co/).
 
