@@ -1,4 +1,4 @@
-Background of the REA model which this software is based on:
+Background of the REA (Resource, Event, Agent) model which this software is based on:
 
 [Bill McCarthy's REA papers](https://www.msu.edu/~mccarth4/)
 
