@@ -9,9 +9,18 @@
 * Manage processes, material, tool and work requirements to fulfill orders [started]
 * Create a Lab Notes app for research and development work [done]
 * Set up a dev/test server [done: http://valdev.webfactional.com/ ]
+* Improve open-source project requirements:
+    * Developer doc at https://readthedocs.org/
+    * Regression tests
+    * Deployment scripts
+    * Contributor guide
+    * Easy beginner enhancement list
+    * Modularize and layer the software better so other networks can modify it more easily
 * Add a Wiki
-* Create a pluggable English vocabulary.
-* Translate the UI into French.
+* Translations (the system vocabulary is set up for translatability, but the translations have not been done)
+    * Create a pluggable English vocabulary.
+    * Translate the UI into French.
+    * Add a content translation system
 * Create visualizations in the system. [started]:
    example: http://valnet.webfactional.com/accounting/project-network/
 * Create exports of combined data for visualizations and reports outside the system.
