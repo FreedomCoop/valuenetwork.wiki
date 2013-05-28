@@ -22,7 +22,7 @@ The other levels of the REA ontology are similarly flexible and configurable:
 ![REA levels](https://raw.github.com/valnet/valuenetwork/master/valuenetwork/site_media/media/photos/rea_levels.png)
 The Type level represents policies and knowledge.  The Type objects are the main places where each network can configure the core concepts to fit their desires.  The Plan level represents schedules and promises.  The Event level represents what really happened.
 
-Several components have been added to the Type level that are not part of the core, but that allow different networks to configure the core to fit their needs without programming: for example, a faceted classification system that is just being deployed now in the dev/test system.
+Several components have been added to the Type level that are not part of the core, but that allow different networks to configure the core to fit their needs without programming: for example, a faceted classification system that is just being deployed now in the dev/test server.
 
 And many different user interfaces, reports, and visualizations can sit on top of the core.
 
