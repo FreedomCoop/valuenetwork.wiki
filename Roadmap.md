@@ -1,5 +1,3 @@
-Roadmap:
-
 * Deploy on Web server so Sensorica members can experiment with it. 
 [done: http://valnet.webfactional.com/ ]
 * Import Sensorica spreadsheet data. [done]
