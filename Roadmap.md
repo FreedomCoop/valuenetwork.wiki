@@ -11,6 +11,7 @@
 * Manage processes, material, tool and work requirements to fulfill orders [started]
 * Create a Lab Notes app for research and development work [done]
 * Set up a dev/test server [done: http://valdev.webfactional.com/ ]
+* Add a faceted classification system with process patterns using the facets to simplify logging different kinds of work. [now deployed in valdev]
 * Improve open-source project requirements:
     * Developer doc at https://readthedocs.org/
     * Regression tests
