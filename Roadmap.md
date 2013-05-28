@@ -10,7 +10,7 @@ Roadmap:
 * Generate dependent demands from orders [done]
 * Manage processes, material, tool and work requirements to fulfill orders [started]
 * Create a Lab Notes app for research and development work [done]
-* 
+* Set up a dev/test server [done: http://valdev.webfactional.com/ ]
 * Add a Wiki
 * Create a pluggable English vocabulary.
 * Translate the UI into French.
