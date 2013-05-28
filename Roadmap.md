@@ -16,6 +16,8 @@
     * Contributor guide
     * Easy beginner enhancement list
     * Modularize and layer the software better so other networks can modify it more easily
+        * For example, the core should be separated from the UI developed for SENSORICA
+        * And the core itself could be split into different apps
     * API
 * Add a Wiki
 * Translations (the system vocabulary is set up for translatability, but the translations have not been done)
