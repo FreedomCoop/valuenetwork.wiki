@@ -1,11 +1,17 @@
-[Software design principles](http://valuenetwork.referata.com/wiki/Essay_on_design)
+Background of the REA model which this software is based on:
 
-[Internal exchanges in a value network](http://valuenetwork.referata.com/wiki/How_internal_exchanges_and_schedules_must_work_in_a_value_network)
+[Bill McCarthy's REA papers](https://www.msu.edu/~mccarth4/)
 
-Older articles on the background of the model:
+[McCarthy's original 1982 REA paper](http://www.msu.edu/user/mccarth4/McCarthy.pdf)
+
+[REA ontology paper](http://www.msu.edu/user/mccarth4/Alabama.doc)
+
+Extending REA from internal business systems into larger economic networks:
 
 [Radically Distributed Supply Chain Systems](http://www.jeffsutherland.org/oopsla97/haugen.html)
 
-[Dependent Demand](http://hillside.net/plop/plop97/Proceedings/haugen.pdf)
+[A semantic model for Internet supply chain collaboration](http://www.jeffsutherland.org/oopsla2000/mccarthy/mccarthy.htm)
+
+[ISO Accounting and Economic Ontology based on REA](http://jtc1sc32.org/doc/N1051-1100/32N1083-CD15944-4-wg1n266.pdf)
 
 [REA Beyond the Enterprise](https://googledrive.com/host/0BxlqOeaPnXHfSmxpd3ZXRVVMNkE/BeyondTheEnterprise.html)
