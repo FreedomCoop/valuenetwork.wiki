@@ -4,7 +4,7 @@
 * Import SENSORICA's past resources with their development history
 * Create interfaces for members to enter contributions. [several done]
     * Todo yet: financial and resource contributions and purchases
-* Create an interface for members to experiment with value equations and income distributions. [mockup, awaiting feedback]
+* Create an interface for members to experiment with value equations and income distributions. [mockup done, real thing awaits more real data]
 * Add Features and Options for configured products [done]
 * Add Orders [done]
 * Generate dependent demands from orders [done]
