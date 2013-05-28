@@ -16,6 +16,7 @@
     * Contributor guide
     * Easy beginner enhancement list
     * Modularize and layer the software better so other networks can modify it more easily
+    * API
 * Add a Wiki
 * Translations (the system vocabulary is set up for translatability, but the translations have not been done)
     * Create a pluggable English vocabulary.
