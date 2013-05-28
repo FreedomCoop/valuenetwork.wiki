@@ -10,6 +10,8 @@ In the meantime:
 
 [Resource Types vs Resources](https://github.com/valnet/valuenetwork/wiki/Resource-Types-vs-Resources)
 
+[Core](https://github.com/valnet/valuenetwork/wiki/Core)
+
 [Roadmap](https://github.com/valnet/valuenetwork/wiki/Roadmap)
 
 [Links](https://github.com/valnet/valuenetwork/wiki/Links)
