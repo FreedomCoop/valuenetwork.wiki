@@ -1,4 +1,4 @@
-* Deploy on Web server so Sensorica members can experiment with it. 
+* Deploy on Web server so SENSORICA members can experiment with it. 
 [done: http://valnet.webfactional.com/ ]
 * Import SENSORICA spreadsheet data. [done once, but needs to be redone]
 * Import SENSORICA's past resources with their development history
