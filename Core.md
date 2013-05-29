@@ -1,4 +1,4 @@
-The software has a core that would be suitable not only for many different kinds of value networks, but also for other types of economic networks: for example, supply chains, joint ventures, and business collaboration networks as described by Verna Allee, a pioneer in value network analysis. Here's an example of her work: [Cisco customer support value network](http://valuenetworksandcollaboration.com/examples/ciscocustomersupport.html).
+The software has a core that would fot not only many different kinds of value networks, but also other types of economic networks: for example, supply chains, joint ventures, and business collaboration networks as described by Verna Allee, a pioneer in value network analysis. Here's an example of her work: [Cisco customer support value network](http://valuenetworksandcollaboration.com/examples/ciscocustomersupport.html).
 
 Then the software has a user interface that was designed in a feedback loop in collaboration with [SENSORICA](http://www.sensorica.co/), which is a pioneering Open Value Network that makes sensors and is now in an R&D stage of development.
 
