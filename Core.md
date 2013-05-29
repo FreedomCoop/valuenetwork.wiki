@@ -10,9 +10,9 @@ These are the main concepts in the REA ontology:
 
 ![REA event](https://raw.github.com/valnet/valuenetwork/master/valuenetwork/site_media/media/photos/REA_event.png)
 
-They form an economic network, where resources flow from agent to agent via events.  These resource flow networks do not care about company or national boundaries.  And the resources themselves can be anything of value: tangible or intangible, materials, ideas, work, kudos, money, alternative currencies, from each according to ability and to each according to need, whatever.
+They form an economic network, where resources flow from agent to agent via events.  These resource flow networks do not care about company or national boundaries.  And the resources themselves can be anything of value: tangible or intangible, materials, ideas, work, kudos, money, alternative currencies, whatever.
 
-A key concept in REA is Duality, which means that each event wants a balancing event: in other words, give and take.  REA uses an abstract word for this relationship in order to make the meaning configurable. The giving and the taking do not need to happen at the same time, or in the same transaction.  And they can have any logic that a network wants: payment in money, swap, earn credits, earn reputation points, share with the commons, whatever.
+A key concept in REA is Duality, which means that each event wants a balancing event: in other words, give and take.  REA uses an abstract word for this relationship in order to make the meaning configurable. The giving and the taking do not need to happen at the same time, or in the same transaction.  And they can have any logic that a network wants: payment in money, swap, earn credits, earn reputation points, share with the commons, from each according to ability and to each according to need, etc.
 
 SENSORICA's version of give and take will use a Value Equation to distribute income according to contributions. At this stage, the software has a [working demo](http://valnet.webfactional.com/accounting/value/2/) of a value equation. The real thing will emerge later.
 
@@ -27,4 +27,3 @@ The Type level represents policies and knowledge.  The Type objects are the main
 Several components have been added to the Type level that are not part of the core, but that allow different networks to configure the core to fit their needs without programming: for example, a faceted classification system that is just being deployed now in the dev/test server.
 
 And many different user interfaces, reports, and visualizations can sit on top of the core.
-
