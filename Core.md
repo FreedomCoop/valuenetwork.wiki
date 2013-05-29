@@ -4,7 +4,7 @@ Then the software has a user interface that was designed in a feedback loop in c
 
 The core and the UI are not well separated at this stage, but the separation is on the [Roadmap](https://github.com/valnet/valuenetwork/wiki/Roadmap).
 
-The core is based on the REA (Resource, Event, Agent) ontology. You can read a short overview on the [Concepts Wiki page](https://github.com/valnet/valuenetwork/wiki/Concepts), and find great detail by following the [Links](https://github.com/valnet/valuenetwork/wiki/Links).
+The core is based on the REA (Resource, Event, Agent) ontology. You can read a short overview on the [Concepts Wiki page](https://github.com/valnet/valuenetwork/wiki/Concepts), and find all the details by following the [Links](https://github.com/valnet/valuenetwork/wiki/Links).
 
 These are the main concepts in the REA ontology:
 
