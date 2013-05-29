@@ -1,6 +1,6 @@
-The software has a core that would fot not only many different kinds of value networks, but also other types of economic networks: for example, supply chains, joint ventures, and business collaboration networks as described by Verna Allee, a pioneer in value network analysis. Here's an example of her work: [Cisco customer support value network](http://valuenetworksandcollaboration.com/examples/ciscocustomersupport.html).
+The software has a core that would fit not only many different kinds of value networks, but also other types of economic networks: for example, supply chains, joint ventures, and business collaboration networks as described by Verna Allee, a pioneer in value network analysis. Here's an example of her work: [Cisco customer support value network](http://valuenetworksandcollaboration.com/examples/ciscocustomersupport.html).
 
-Then the software has a user interface that was designed in a feedback loop in collaboration with [SENSORICA](http://www.sensorica.co/), which is a pioneering Open Value Network that makes sensors and is now in an R&D stage of development.
+Then the software has a user interface that was designed in a feedback loop in collaboration with [SENSORICA](http://www.sensorica.co/), a pioneering Open Value Network that makes sensors and is now in an R&D stage of development.
 
 The core and the UI are not well separated at this stage, but the separation is on the [Roadmap](https://github.com/valnet/valuenetwork/wiki/Roadmap).
 
@@ -10,9 +10,9 @@ These are the main concepts in the REA ontology:
 
 ![REA event](https://raw.github.com/valnet/valuenetwork/master/valuenetwork/site_media/media/photos/REA_event.png)
 
-They form an economic network, where resources flow from agent to agent via events.  These resource flow networks do not care about company or national boundaries.  And the resources themselves can be anything of value: tangible or intangible, materials, ideas, work, kudos, money, alternative currencies, whatever.
+They form an economic network, where resources flow from agent to agent to agent via events.  These resource flow networks do not care about company or national boundaries.  And the resources themselves can be anything of value: tangible or intangible, materials, ideas, work, kudos, money, alternative currencies, whatever.
 
-A key concept in REA is Duality, which means that each event wants a balancing event: in other words, give and take.  REA uses an abstract word for this relationship in order to make the meaning configurable. The giving and the taking do not need to happen at the same time, or in the same transaction.  And they can have any logic that a network wants: payment in money, swap, earn credits, earn reputation points, share with the commons, from each according to ability and to each according to need, etc.
+A key concept in REA is Duality, which means that each event wants one or more balancing events: in other words, give and take.  REA uses an abstract word for this relationship in order to make the meaning configurable. The giving and the taking do not need to happen at the same time, or in the same transaction.  And they can have any logic that a network wants: payment in money, swap, earn credits, earn reputation points, share with the commons, from each according to ability and to each according to need, etc.
 
 SENSORICA's version of give and take will use a Value Equation to distribute income according to contributions. At this stage, the software has a [working demo](http://valnet.webfactional.com/accounting/value/2/) of a value equation. The real thing will emerge later.
 
