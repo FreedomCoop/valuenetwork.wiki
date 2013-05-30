@@ -10,7 +10,7 @@ Extending REA from internal business systems into larger economic networks:
 
 [Radically Distributed Supply Chain Systems](http://www.jeffsutherland.org/oopsla97/haugen.html)
 
-[A semantic model for Internet supply chain collaboration](http://www.jeffsutherland.org/oopsla2000/mccarthy/mccarthy.htm)
+[A semantic model for Internet supply chain collaboration](http://www.jeffsutherland.org/oopsla2000/mccarthy/mccarthy.htm) most of the internal links are broken
 
 [ISO Accounting and Economic Ontology based on REA](http://jtc1sc32.org/doc/N1051-1100/32N1083-CD15944-4-wg1n266.pdf)
 
