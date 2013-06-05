@@ -36,3 +36,6 @@
 **Longer term:**
 * Create a protocol for nodes in a federated value system to communicate and transact with one another.
 * Convert the valueaccounting Django app to another platform to test the protocol between platforms and serve as a proof of concept of a language and framework neutral accounting design..
+
+**Even longer term:**
+* Implement a [distributed hash table](http://en.wikipedia.org/wiki/Distributed_hash_table) a la [Freenet](http://en.wikipedia.org/wiki/Freenet) for global value streams
