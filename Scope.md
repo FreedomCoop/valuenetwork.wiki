@@ -44,4 +44,4 @@ For example, we intend through protocol and API to allow people to interact with
 * CRM
 * Payments
 
-Any such systems that are readily available as open-source software and would work for a value network are probably not worth developing inside the valuenetwork software, but should be integrated via an API.
+Any such systems that are readily available as open-source software and would work for a value network are probably not worth developing inside the valuenetwork software, but should be integrated via an API. (But making the results available to the system of record as required.)
