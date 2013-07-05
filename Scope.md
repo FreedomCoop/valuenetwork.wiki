@@ -23,7 +23,7 @@ In terms of customary business system modules, the scope will include:
 * Production schedules, including all resource requirements.
 * Inventory in a large sense, including tracking resources like designs and ideas.
 * Small-batch manufacturing. (If a network grows to where they need high volume production, all bets are off. But it will be a good problem to have.)
-* Entry of work time and resource production and use.
+* Logging of work time and resource production and use.
 * Purchasing and Receiving.
 * Shipping.
 * Accounting, both conventional and unconventional.
