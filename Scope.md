@@ -4,7 +4,7 @@ You could compare it to an ERP (Enterprise Resource Planning) system except that
 
 Or you could compare it to a supply chain management system except that it is not really focused on management, either.
 
-But the scope is comparable in ambitiousness to both of those systems.  In other words, huge.
+But the intended scope is comparable in ambitiousness to both of those systems.  In other words, huge.
 
 The software intends to be a "system of record" for a value network.  "System of record" in this case means "providing all of the information required to produce, using, exchange and share value" and "a value network" is defined only by the participants. Could be small, could be large. Could be simple or complex.
 
