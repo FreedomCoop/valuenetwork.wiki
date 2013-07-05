@@ -4,6 +4,8 @@ In the meantime:
 
 [Concepts] (https://github.com/valnet/valuenetwork/wiki/Concepts)
 
+[Scope](Scope)
+
 [Recipes](https://github.com/valnet/valuenetwork/wiki/Recipes)
 
 [Value Streams](https://github.com/valnet/valuenetwork/wiki/Value-Streams)
