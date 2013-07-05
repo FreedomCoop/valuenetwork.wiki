@@ -32,3 +32,13 @@ In terms of customary business system modules, the scope will include:
 We also intend the scope to extend to Internet-scale, not by making this software that large, but by developing a protocol by which different networks, using the same or different software, can interchange information and values.
 
 We also plan an API whereby other systems or methods of posting or receiving information can be connected to the [Core](Core) of the software. This should allow people to use or develop other interfaces that still maintain the core of a system of record.
+
+**Not part of the scope**
+
+(At least at this stage)
+
+* E-commerce (a customer order taking system).  SENSORICA, for example, will develop a separate e-commerce system and it will send orders to the valuenetwork system via an API.
+* CRM
+* Payments
+
+Any such systems that are readily available as open-source software and would work for a value network are probably not worth developing inside the valuenetwork software, but should be integrated via an API.
