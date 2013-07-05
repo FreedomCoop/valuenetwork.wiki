@@ -30,7 +30,7 @@ In terms of customary **business system modules**, the scope will include:
 * Economic analysis.
 * Simulation.
 
-We also intend the scope to extend to Internet-scale, not by making this software that large, but by developing a **protocol** by which different networks, using the same or different software, can interchange information and values.
+We also intend the scope to extend to **Internet-scale**, not by making this software that large, but by developing a **protocol** by which different networks, using the same or different software, can interchange information and values.
 
 We also plan an **API** whereby other systems or methods of posting or receiving information can be connected to the [Core](Core) of the software. This should allow people to use or develop other interfaces that still maintain the core of a system of record.
 
