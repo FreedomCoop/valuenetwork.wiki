@@ -4,7 +4,7 @@ In the meantime:
 
 [Concepts] (https://github.com/valnet/valuenetwork/wiki/Concepts)
 
-[Scope](Scope)
+[Scope](https://github.com/valnet/valuenetwork/wiki/Scope)
 
 [Recipes](https://github.com/valnet/valuenetwork/wiki/Recipes)
 
