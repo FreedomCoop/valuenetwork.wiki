@@ -20,6 +20,7 @@ In terms of customary business system modules, the scope will include:
 * Customer and R&D (internal) orders and generation of dependent demands (similar to MRP and CRP).
 * Research and Development processes.
 * Production schedules, including all resource requirements.
+* Inventory in a large sense, including tracking resources like designs and ideas.
 * Small-batch manufacturing. (If a network grows to where they need high volume production, all bets are off. But it will be a good problem to have.)
 * Entry of work time and resource production and use.
 * Purchasing and Receiving.
