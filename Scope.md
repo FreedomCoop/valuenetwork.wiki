@@ -33,6 +33,8 @@ We also intend the scope to extend to Internet-scale, not by making this softwar
 
 We also plan an API whereby other systems or methods of posting or receiving information can be connected to the [Core](Core) of the software. This should allow people to use or develop other interfaces that still maintain the core of a system of record.
 
+For example, we intend through protocol and API to allow people to interact with the system of record through email, as well as other methods.
+
 **Not part of the scope**
 
 (At least at this stage)
