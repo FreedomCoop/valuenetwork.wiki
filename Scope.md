@@ -18,6 +18,7 @@ The software intends to be a "system of record" for a value network.  "System of
 In terms of customary business system modules, the scope will include:
 * Bills of material and routings (combined into [Recipes](Recipes)).
 * Customer and R&D (internal) orders and generation of dependent demands (similar to MRP and CRP).
+* Research and Development processes.
 * Production schedules, including all resource requirements.
 * Small-batch manufacturing. (If a network grows to where they need high volume production, all bets are off. But it will be a good problem to have.)
 * Entry of work time and resource production and use.
