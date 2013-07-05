@@ -16,7 +16,7 @@ The software intends to be a "system of record" for a value network.  "System of
 * Distribution of income to contributors according to a "value equation".
 
 In terms of customary business system modules, the scope will include:
-* Bills of material and routings (combined into Recipes).
+* Bills of material and routings (combined into [Recipes](Recipes)).
 * Customer and R&D (internal) orders and generation of dependent demands (similar to MRP and CRP).
 * Production schedules, including all resource requirements.
 * Entry of work time and resource production and use.
