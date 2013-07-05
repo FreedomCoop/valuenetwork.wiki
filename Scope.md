@@ -6,7 +6,7 @@ Or you could compare it to a supply chain management system except that it is no
 
 But the intended scope is comparable in ambitiousness to both of those systems.  In other words, huge.
 
-The software intends to be a **"system of record"** for a value network.  "System of record" in this case means "providing all of the information required to produce, using, exchange and share value" and "a value network" is defined only by the participants. Could be small, could be large. Could be simple or complex. Could have different rules, although an emerging definition of "open value network" would constrain the rules so that, for example, a closed-source group that exploits its contributors would not apply.
+The software intends to be a **"system of record"** for a value network.  "System of record" in this case means "providing all of the information required to produce, use, exchange and share value" and "a value network" is defined only by the participants. Could be small, could be large. Could be simple or complex. Could have different rules, although an emerging definition of "open value network" would constrain the rules so that, for example, a closed-source group that exploits its contributors would not apply.
 
 "All of the information" includes:
 * Definitions and standards for resources, events and agents. (See [Concepts](Concepts))
