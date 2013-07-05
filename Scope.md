@@ -1,0 +1,29 @@
+This page is work-in-process to describe the intended scope of the valuenetwork software project.
+
+You could compare it to an ERP (Enterprise Resource Planning) system except that it is not for enterprises nor is it focused on planning.
+
+Or you could compare it to a supply chain management system except that it is not really focused on management, either.
+
+But the scope is comparable in ambitiousness to both of those systems.  In other words, huge.
+
+The software intends to be a "system of record" for a value network.  "System of record" in this case means "providing all of the information required to produce, using, exchange and share value" and "a value network" is defined only by the participants. Could be small, could be large. Could be simple or complex.
+
+"All of the information" includes:
+* Definitions and standards for resources, events and agents. (See [Concepts](Concepts))
+* Plans for producing, using, exchanging and sharing value.
+* Events that produce, use, exchange and share value.
+* Contributions from individual network members of work and resources.
+* Distribution of income to contributors according to a "value equation".
+
+In terms of customary business system modules, the scope will include:
+* Bills of material and routings (combined into Recipes).
+* Customer and R&D (internal) orders and generation of dependent demands (similar to MRP and CRP).
+* Production schedules, including all resource requirements.
+* Entry of work time and resource production and use.
+* Purchasing and Receiving.
+* Shipping.
+* Accounting, both conventional and unconventional.
+* Economic analysis.
+* Simulation.
+
+We also intend the scope to extend to Internet-scale, not by making this software that large, but by developing a protocol by which different networks, using the same or different software, can interchange information and values.
