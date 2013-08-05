@@ -19,3 +19,9 @@ Money is one exception: a Resource Type that might be instantiated in a pile of 
 Some Resources may never be instantiated: for example Types of Work, measured in hours.  The hours come and go.  You could add them to a calendar, but then would you subtract them from the calendar when used? You would more likely want to mark them "busy" on the future calendar when they are scheduled to be used. The same goes for any other Resource that is measured in time: for example, tool, equipment or facility use measured in hours.
 
 _(Note: the Value Network software does not now allocate calendar times to processes.  It may do so in the future, but that will depend on some benefit more valuable than the work expended in developing the feature.)_
+
+### Modeling Resource Types
+
+This is an art and a skill. People are trained and have full-time jobs in manufacturing companies to do nothing but.
+
+The general rule is that all Resources of a Resource Type should be substitutable for their intended use.  So if you have a collection of microscopes or laser drivers or wheels and you can use any one of the collection, those are all the same Resource Type.  If not, not.
