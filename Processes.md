@@ -1,0 +1,1 @@
+![process structure](https://docs.google.com/drawings/d/1tHU8H3QWlsykBvUrVpucolf5RV3dbXRrPVRywaM6rX8/edit?usp=sharing)
