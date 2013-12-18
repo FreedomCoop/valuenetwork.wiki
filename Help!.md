@@ -8,7 +8,8 @@ _See also [Roadmap](https://github.com/valnet/valuenetwork/wiki/Roadmap)_
     * installation and deployment packaging and scripts
     * contributor guide
 * Translations
-* Interactive graphics, e.g. better network diagrams, recipe editor, etc.
-* Mobile apps to use APIs
+* Interactive Javascript graphics, e.g. better network diagrams, recipe editor, etc. See current semi-lame [network diagram](http://valnet.webfactional.com/accounting/project-network/).
+* Mobile apps to use APIs.
+    * Might also want help creating APIs.
 
 
