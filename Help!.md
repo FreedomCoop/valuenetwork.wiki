@@ -1,6 +1,6 @@
 ### We need help. What help do we need?
 
-_See also [Roadmap](https://github.com/valnet/valuenetwork/wiki/Roadmap)_
+_See also [Roadmap](https://github.com/valnet/valuenetwork/wiki/Roadmap)_ and [issues for new people](https://github.com/valnet/valuenetwork/issues?labels=for+new+people&state=open)
 
 **Immediate needs:**
 
