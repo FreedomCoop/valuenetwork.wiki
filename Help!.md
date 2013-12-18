@@ -6,7 +6,7 @@ _See also [Roadmap](https://github.com/valnet/valuenetwork/wiki/Roadmap) and [is
 
 _(They can learn, but you are probably better...)_
 
-* Improving the open-source-project features of the project, making it easier and more attractive to new programmers. As in:
+* Improving the open-source-project features of the project, making it easier and more attractive to new programmers. For example:
     * Installation and deployment packaging and scripts (maybe Docker?).
     * Developer doc (using [Readthedocs](https://readthedocs.org/)).
     * More regression tests (see [existing tests](https://github.com/valnet/valuenetwork/tree/master/valuenetwork/valueaccounting/tests)). Not so necessary for others to do, but a good way to learn the internals.
