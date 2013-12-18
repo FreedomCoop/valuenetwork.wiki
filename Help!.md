@@ -2,7 +2,7 @@
 
 _See also [Roadmap](https://github.com/valnet/valuenetwork/wiki/Roadmap) and [issues for new people](https://github.com/valnet/valuenetwork/issues?labels=for+new+people&state=open)._
 
-**Immediate needs** that the current programmers either do not know how, or do not have time, to do:
+**Short-term needs** that the current programmers either do not know how, or do not have time, to do:
 
 _(They can learn, but you are probably better...)_
 
