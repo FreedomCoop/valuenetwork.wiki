@@ -17,3 +17,5 @@ In the meantime:
 [Roadmap](https://github.com/valnet/valuenetwork/wiki/Roadmap)
 
 [Links](https://github.com/valnet/valuenetwork/wiki/Links)
+
+[We need help!](https://github.com/valnet/valuenetwork/wiki/Help!)
