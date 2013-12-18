@@ -2,7 +2,7 @@
 
 _See also [Roadmap](https://github.com/valnet/valuenetwork/wiki/Roadmap) and [issues for new people](https://github.com/valnet/valuenetwork/issues?labels=for+new+people&state=open)._
 
-**Immediate needs:**
+**Immediate needs** that the current programmers either do not know how or do not have time to do:
 
 * Improving the open-source-project features of the project, making it easier and more attractive to new programmers. As in:
     * developer doc
