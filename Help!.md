@@ -2,6 +2,8 @@
 
 _See also [Roadmap](https://github.com/valnet/valuenetwork/wiki/Roadmap)_
 
+**Immediate needs:**
+
 * Improving the open-source-project features of the project, making it easier and more attractive to new programmers. As in:
     * developer doc
     * regression tests
