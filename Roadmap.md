@@ -40,4 +40,4 @@
 
 **Even longer term:**
 * Implement a [distributed hash table](http://en.wikipedia.org/wiki/Distributed_hash_table) a la [Freenet](http://en.wikipedia.org/wiki/Freenet) for global value streams
-* Implement a 
+* Implement a live object cache for an overall speedup.
