@@ -11,7 +11,7 @@
 * Manage processes, material, tool and work requirements to fulfill orders [started]
 * Create a Lab Notes app for research and development work [done]
 * Set up a dev/test server [done: http://valdev.webfactional.com/ ]
-* Add a faceted classification system with process patterns using the facets to simplify logging different kinds of work. [now deployed in valdev]
+* Add a faceted classification system with process patterns using the facets to simplify logging different kinds of work. [done, but the facets and patterns themselves are still works in progress]
 * Improve open-source project requirements:
     * Developer doc at https://readthedocs.org/
     * Regression tests
@@ -21,7 +21,7 @@
     * Modularize and layer the software better so other networks can modify it more easily
         * For example, the core should be separated from the UI developed for SENSORICA
         * And the core itself could be split into different apps
-    * API
+    * APIs
 * Add a Wiki
 * Translations (the system vocabulary is set up for translatability, but the translations have not been done)
     * Create a pluggable English vocabulary.
@@ -32,6 +32,7 @@
 * Create exports of combined data for visualizations and reports outside the system.
     [exports of simple data done]
 * Add a reversion system (revision tracking and undo) for product and process design changes.
+* Start to use a Javascript MVC framework like Angular to speed up complex interfaces like Recipes and process logging.
 
 **Longer term:**
 * Create a protocol for nodes in a federated value system to communicate and transact with one another.
@@ -39,3 +40,4 @@
 
 **Even longer term:**
 * Implement a [distributed hash table](http://en.wikipedia.org/wiki/Distributed_hash_table) a la [Freenet](http://en.wikipedia.org/wiki/Freenet) for global value streams
+* Implement a 
