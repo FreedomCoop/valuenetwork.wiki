@@ -33,6 +33,7 @@
     [exports of simple data done]
 * Add a reversion system (revision tracking and undo) for product and process design changes.
 * Start to use a Javascript MVC framework like Angular to speed up complex interfaces like Recipes and process logging.
+* Start to implement pieces of a [hypergraphic UI](https://docs.google.com/drawings/d/14Ochj955jSTm2Upoa5VK6YfWkSlFGVWIEBdJ1WSJuxE/edit?usp=sharing). 
 
 **Longer term:**
 * Create a protocol for nodes in a federated value system to communicate and transact with one another.
