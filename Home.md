@@ -1,7 +1,7 @@
 This is a possible implementation of _value network accounting_. 
 Value network accounting was developed in collaboration with [SENSORICA] (http://www.sensorica.co/), which is one possible implementation of the [Open Value Network model] (http://valuenetwork.referata.com/wiki/Main_Page).
 
-In the meantime:
+# Main sections
 
 [Concepts] (https://github.com/valnet/valuenetwork/wiki/Concepts)
 
@@ -20,3 +20,9 @@ In the meantime:
 [Links](https://github.com/valnet/valuenetwork/wiki/Links)
 
 [We need help!](https://github.com/valnet/valuenetwork/wiki/Help!)
+
+
+# Links
+[Why do we need a value accounting system] (http://multitudeproject.blogspot.ca/2014/01/why-do-we-need-value-accounting-system.html) - blog post on Multitude
+
+[Value accounting as defined within the Open Value Network model](http://valuenetwork.referata.com/wiki/Value_accounting_system) - on OVN wiki
