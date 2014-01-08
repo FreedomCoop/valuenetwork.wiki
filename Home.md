@@ -1,4 +1,5 @@
-Home page content to come.
+This is a possible implementation of _value network accounting_. 
+Value network accounting was developed in collaboration with [SENSORICA] (http://www.sensorica.co/), which is one possible implementation of the [Open Value Network model] (http://valuenetwork.referata.com/wiki/Main_Page).
 
 In the meantime:
 
