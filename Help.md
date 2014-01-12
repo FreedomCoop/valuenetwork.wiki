@@ -24,3 +24,11 @@ _(They can learn, but you are probably better...)_
 * Could host one or two interns with some basic knowledge of Python or Django, or Javascript, who want some actual project experience with experienced developers.
 * We welcome people to join the open source project as developers (unpaid for the foreseeable future, but if and when the project gets some income, it will be distributed to the contributors).  (Caveat - see above, we aren't well set up as an open source project yet.)
  
+** Skill requirements ** vary depending on the task.
+* The base software is developed using the Python programming language and the Django web application framework (which is all written in Python). So if you know Python, you can learn Django pretty easily, and we can help. If you already know Django, so much the better.
+* We have a lot of need for dev ops skills (server admin, app packaging, deployment scripts, etc.)
+* Javascript, especially javascript graphics, could be used in several ways.
+* Documentation skills would be very useful.
+* Translation! Especially into French and Spanish. (We might have Spanish on the way.)
+* Design? User experience design?
+* If you want to participate, we can figure out something that you can do!
