@@ -23,3 +23,5 @@ _(They can learn, but you are probably better...)_
 
 * Could host one or two interns with some basic knowledge of Python or Django, who want some actual project experience with experienced developers.
 * We welcome people to join the open source project as developers (unpaid for the foreseeable future, but if and when the project gets some income, it will be distributed to the contributors).  (Caveat - see above, we aren't well set up as an open source project yet.)
+
+**See also** [this document prepared for a hackathon to be](https://docs.google.com/document/d/1BiQB4mrfvm7dwodNk5pMaKwglu5sMWVvP87YtpKicZQ/edit).
