@@ -1,6 +1,6 @@
 ### We need help. What help do we need?
 
-_See also [Roadmap](https://github.com/valnet/valuenetwork/wiki/Roadmap) and [issues for new people](https://github.com/valnet/valuenetwork/issues?labels=for+new+people&state=open) and [this document prepared for a hackathon to be](https://docs.google.com/document/d/1BiQB4mrfvm7dwodNk5pMaKwglu5sMWVvP87YtpKicZQ/edit)._
+_See also [Roadmap](https://github.com/valnet/valuenetwork/wiki/Roadmap) and [issues for new people](https://github.com/valnet/valuenetwork/issues?labels=for+new+people&state=open) and [this document prepared for a proposed hackathon](https://docs.google.com/document/d/1BiQB4mrfvm7dwodNk5pMaKwglu5sMWVvP87YtpKicZQ/edit)._
 
 **Short-term needs** that the current programmers either do not know how, or do not have time, to do:
 
