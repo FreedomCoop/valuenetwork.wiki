@@ -19,7 +19,7 @@ Value network accounting was developed in collaboration with [SENSORICA] (http:/
 
 [Links](https://github.com/valnet/valuenetwork/wiki/Links)
 
-[We need help!](https://github.com/valnet/valuenetwork/wiki/Help!)
+[We need help!](https://github.com/valnet/valuenetwork/wiki/Help)
 
 
 # Links
