@@ -13,6 +13,7 @@ _(They can learn, but you are probably better...)_
     * More regression tests (see [existing tests](https://github.com/valnet/valuenetwork/tree/master/valuenetwork/valueaccounting/tests)). Not so necessary for others to do, but a good way to learn the internals.
     * Contributor guide.
     * Whatever else a real open-source project guru would advise.
+* If you are really good with Django, some help with some performance problems
 * Translations
 * Interactive Javascript graphics, e.g. better network diagrams, recipe editor, etc. See current semi-lame [network diagram](http://valnet.webfactional.com/accounting/project-network/).
 * Mobile apps using APIs.
