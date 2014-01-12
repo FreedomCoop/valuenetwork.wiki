@@ -22,4 +22,4 @@ _(They can learn, but you are probably better...)_
 **General needs** that the current programmers know how to do but could always use some help in:
 
 * Could host one or two interns with some basic knowledge of Python or Django, who want some actual project experience with experienced developers.
-* We welcome people to join the open source project as developers (unpaid for the foreseeable future, but if and when the project gets some income, it will be distributed to the contributors).  (Caveat - see above, we aren't well set up as an open source project.)
+* We welcome people to join the open source project as developers (unpaid for the foreseeable future, but if and when the project gets some income, it will be distributed to the contributors).  (Caveat - see above, we aren't well set up as an open source project yet.)
