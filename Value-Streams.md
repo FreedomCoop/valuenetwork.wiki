@@ -1,6 +1,6 @@
 This the first stab at explaining a valuable offshoot of the Value Accounting app: Value Streams.
 
-**Update:** we have almost everything in the required structures and logic to do this. We need mostly the ability to visualize it, which is coming...
+**Update:** _We have almost everything in the required structures and logic to do this. We need mostly the ability to visualize it, which is coming..._
 
 Value Streams are the information streams that flow back and forth from one corner of a value network to another.
 
