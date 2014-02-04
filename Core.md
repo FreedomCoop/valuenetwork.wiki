@@ -26,6 +26,10 @@ The Type level represents policies, procedures, rules and patterns.  The Type ob
 
 The Plan level represents schedules and promises.  The Event level represents what really happened.
 
+Recipes use the elements inside their outline, configured as a network.
+
+Value Streams use the elements inside their outline, configured as a network.
+
 Several components have been added to the Type level that are not part of the core, but that allow different networks to configure the core to fit their needs without programming: for example, a [faceted classification system](http://valuenetwork.referata.com/wiki/Faceted_Classification_and_Process_Patterns) that is just being deployed now in the dev/test server.
 
 And many different user interfaces, reports, and visualizations can sit on top of the core.
