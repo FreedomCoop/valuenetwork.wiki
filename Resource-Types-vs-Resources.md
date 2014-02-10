@@ -30,7 +30,7 @@ The general rule of thumb in manufacturing is that all Resources of a Resource T
 
 The substitutability rule of thumb does not work well for the Guerrilla Translators. We are trying an experiment: adding a flag to Resource Types called "substitutable" (True or False). For GT, the setting is almost always False. What that means is that their translation resources are always created for a single order, whether a customer order or an internal work order.  (An order in valnet is a chain or tree of processes that has a destination, moving toward one or more end items.)  
 
-So if a Resource Type is not substitutable, each of its resources will be marked with the order for which they were created, and only those resources will appear to be selected for logging. In other words, non-substitutable resources are used in one and only one order flow.
+So if a Resource Type is not substitutable, each of its resources will be marked with the order for which they were created, and only those resources will appear to be selected for logging. In other words, non-substitutable resources will be usable in one and only one order flow. (This logic may be too restrictive, but that will be part of the experiment.)
 
 The alternative for this experiment would be for GT to create new Resource Types for every order, which would be a lot of unnecessary work, and would mean that many system features (such as automatic schedule generation from Recipes) would not be usable.  
 
