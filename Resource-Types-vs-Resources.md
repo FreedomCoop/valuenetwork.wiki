@@ -24,4 +24,14 @@ _(Note: the Value Network software does not now allocate calendar times to proce
 
 This is an art and a skill. People are trained and have full-time jobs in manufacturing companies to do nothing but.
 
-The general rule is that all Resources of a Resource Type should be substitutable for their intended use.  So if you have a collection of microscopes or laser drivers or wheels and you can use any one of the collection, those are all the same Resource Type.  If not, not.
+The general rule of thumb in manufacturing is that all Resources of a Resource Type should be substitutable for their intended use.  So if you have a collection of microscopes or laser drivers or wheels and you can use any one of the collection, those are all the same Resource Type.  If not, not.
+
+**An experiment**
+
+The substitutability rule of thumb does not work well for the Guerrilla Translators. We are trying an experiment: adding a flag to Resource Types called "substitutable" (True or False). For GT, the setting is almost always False. What that means is that their translation resources are always created for a single order, whether a customer order or an internal work order.  (An order in valnet is a chain or tree of processes that has a destination, moving toward one or more end items.)  
+
+So if a Resource Type is not substitutable, each of its resources will be marked with the order for which they were created, and only those resources will appear to be selected for logging.
+
+The alternative for this experiment would be for GT to create new Resource Types for every order, which would be a lot of unnecessary work, and would mean that many system features (such as automatic schedule generation from Recipes) would not be usable.  
+
+This experiment may also be useful in other networks. We'll see how it works for GT and report back here.
