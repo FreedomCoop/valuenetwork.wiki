@@ -2,7 +2,7 @@ Recipes are intended to contain all the information required to manufacture a pr
 
 They are combinations of bills of material, processing instructions (routings), other inputs like labor and equipment requirements, and possible suppliers for the inputs.
 
-They are also recursive structures. In other words, if an input component has recipe itself, that recipe can be incorporated into its parent, so you can view a processing tree from parents through children unto many generations.  
+They are also recursive structures. In other words, if an input component has a recipe itself, that recipe can be incorporated into its parent, so you can view a processing tree from parents through children unto many generations.  
 
 For example:
 
