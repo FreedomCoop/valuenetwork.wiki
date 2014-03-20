@@ -6,6 +6,6 @@ Planning Work (to be done)
 
 Logging Financial and Material Contributions (to be done)
 
-
+Coordination of Work (to be done)
 
 
