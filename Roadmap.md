@@ -1,10 +1,9 @@
 * Deploy on Web server so SENSORICA members can experiment with it. 
 [done: http://valnet.webfactional.com/ ]
-* Import SENSORICA spreadsheet data. [done once, but needs to be redone]
+* Import SENSORICA spreadsheet data. [done]
 * Import SENSORICA's past resources with their development history
-* Create interfaces for members to enter contributions. [several done]
-    * Todo yet: financial and resource contributions and purchases
-* Create an interface for members to experiment with value equations and income distributions. [mockup done, real thing awaits more real data]
+* Create interfaces for members to enter contributions. [done]
+* Create an interface for members to experiment with value equations and income distributions. [mockup done, real thing awaits more real data and definition]
 * Add Features and Options for configured products [done]
 * Add Orders [done]
 * Generate dependent demands from orders [done]
