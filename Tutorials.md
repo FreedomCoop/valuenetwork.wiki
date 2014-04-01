@@ -1,4 +1,4 @@
-Network Setup (to be done)
+[Network Setup] (https://docs.google.com/presentation/d/1ztnDX-Cf-PmQPUNxAfntNBBpLH9mhsQ2lrJ77Ty8Plw/edit?usp=sharing)
 
 Planning Work (to be done)
 
