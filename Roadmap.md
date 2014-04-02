@@ -11,6 +11,7 @@
 * Create a Lab Notes app for research and development work [done]
 * Set up a dev/test server [done: http://valdev.webfactional.com/ ]
 * Add a faceted classification system with process patterns using the facets to simplify logging different kinds of work. [done, but the facets and patterns themselves are still works in progress]
+* Design and implement a model for networks of networks, that can live in a single instance or be federated among many instances of the software
 * Improve open-source project requirements:
     * Developer doc at https://readthedocs.org/
     * Regression tests
@@ -28,7 +29,9 @@
     * Translate the UI into French.
     * Add a content translation system
 * Create visualizations in the system. [started]:
-   example: http://valnet.webfactional.com/accounting/project-network/
+   examples: 
+** http://valnet.webfactional.com/accounting/project-network/
+** http://valnet.webfactional.com/accounting/processes-graph/
 * Create exports of combined data for visualizations and reports outside the system.
     [exports of simple data done]
 * Add a reversion system (revision tracking and undo) for product and process design changes.
