@@ -30,8 +30,8 @@
     * Add a content translation system
 * Create visualizations in the system. [started]:
    examples: 
-** http://valnet.webfactional.com/accounting/project-network/
-** http://valnet.webfactional.com/accounting/processes-graph/
+    * http://valnet.webfactional.com/accounting/project-network/
+    * http://valnet.webfactional.com/accounting/processes-graph/
 * Create exports of combined data for visualizations and reports outside the system.
     [exports of simple data done]
 * Add a reversion system (revision tracking and undo) for product and process design changes.
