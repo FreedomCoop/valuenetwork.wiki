@@ -17,6 +17,8 @@ Value network accounting is being developed in collaboration with [SENSORICA] (h
 
 [Roadmap](https://github.com/valnet/valuenetwork/wiki/Roadmap)
 
+[Networks of networks](https://github.com/valnet/valuenetwork/wiki/Networks-of-networks)
+
 [Links](https://github.com/valnet/valuenetwork/wiki/Links)
 
 [Tutorials](https://github.com/valnet/valuenetwork/wiki/Tutorials) 
