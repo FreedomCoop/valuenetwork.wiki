@@ -8,7 +8,7 @@ Value Streams are similar to Activity Streams in social networks. Activity strea
 
 If you think of a value network as a river system (although the analogy breaks down after awhile), upstream toward the source you find the creators of values and downstream in the delta you find the people who use the values created.  
 
-![river system](http://www.pacificislandtravel.com/nature_gallery/geomorpohology3.gif)
+![river system](http://www.geographypods.com/uploads/7/6/2/2/7622863/_917469752.gif)
 
 Needs, wants and ideas of what-could-be rise up from the delta like jazz and ripple upstream through layers of value creators.  If the demand can be met by a defined [recipe](https://github.com/bhaugen/valuenetwork/wiki/Recipes), the value accounting system will explode through the recipes and schedule the work that will fill the demand.  If it's a new idea, a group will need to organize to design a way to do it, and the group will include whoever came up with the idea.
 
