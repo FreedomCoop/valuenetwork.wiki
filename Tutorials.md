@@ -8,4 +8,5 @@ Logging Financial and Material Contributions (to be done)
 
 Coordination of Work (to be done)
 
-
+Sensorica's tutorials:
+http://valuenetwork.referata.com/wiki/SENSORICA_VAS_tutorials
