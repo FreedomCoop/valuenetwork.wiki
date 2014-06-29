@@ -1,4 +1,4 @@
-We started with recipes to manufacture products from components,described [here](https://github.com/valnet/valuenetwork/wiki/Recipes).
+We started with recipes to manufacture products from components, described [here](https://github.com/valnet/valuenetwork/wiki/Recipes).
 
 Then the software started to be used by some networks (for example, the Guerrilla Translators) that did not make products from components. Instead they took documents through a series of changes. So those manufacturing recipes did not work for them.
 
