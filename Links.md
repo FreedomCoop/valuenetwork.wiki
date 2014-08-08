@@ -16,4 +16,4 @@ Extending REA from internal business systems into larger economic networks:
 
 [REA Beyond the Enterprise](https://googledrive.com/host/0BxlqOeaPnXHfSmxpd3ZXRVVMNkE/BeyondTheEnterprise.html)
 
-Besides REA, the other main core concept is [dependent demand](http://hillside.net/plop/plop97/Proceedings/haugen.pdf). We do event-driven Resource Requirements Planning.
+Besides REA, the other main core concept is [dependent demand](http://hillside.net/plop/plop97/Proceedings/haugen.pdf). We do event-driven Resource Requirements Planning based on that pattern.
