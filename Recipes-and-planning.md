@@ -8,7 +8,7 @@ Planning has the following purposes:
 
 In other words, if you do this, nobody should ever need to go looking for what to do. It should just come to them.
 
-Don’t think of planning as this top-down command-and-control situation. The plans offer opportunities for people to work. They choose what to do.
+Don’t think of planning as this top-down command-and-control situation. The plans offer opportunities for people to work. They choose what to do. Some network member could create a plan, or plans could be created in meetings. The plans are created order-by-order, one at a time, so planning does not require this big upfront effort. Can be added as needed, whenever.
 
 But all of the above requires recipes. The first recipes we created were wrong: they were manufacturing recipes when Sensorica, the first user network, was not ready for manufacturing. They were in a state of chaotic R&D.
 
