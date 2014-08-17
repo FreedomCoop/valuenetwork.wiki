@@ -1,6 +1,6 @@
 Recipes and planning go hand-in-hand in this system.
 
-If you got a recipe, you can automatically generate all of the pieces of work-to-do in the recipe. That's what we mean by a plan. The plan takes the form of orders: either customer orders or work orders. You specify what you want to create, and the recipe generates all of the details. A lot easier than doing it by hand.
+If you got a recipe, you can automatically generate all of the related pieces of work-to-do in the recipe. That's what we mean by a plan. The plan takes the form of orders: either customer orders or work orders. Each order contains all the components of a process flow. You specify what you want to create, and the recipe generates all of the details. A lot easier than doing it by hand.
 
 Planning has the following purposes:
 * explain what needs to be done
