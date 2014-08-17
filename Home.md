@@ -9,6 +9,8 @@ Value network accounting is being developed in collaboration with [SENSORICA] (h
 
 [Recipes](https://github.com/valnet/valuenetwork/wiki/Recipes)
 
+[Recipe Types](Recipe_Types)
+
 [Recipes and planning](Recipes_and_planning)
 
 [Value Streams](https://github.com/valnet/valuenetwork/wiki/Value-Streams)
