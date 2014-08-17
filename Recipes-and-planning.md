@@ -14,7 +14,7 @@ But all of the above requires recipes. The first recipes we created were wrong: 
 
 By chaotic R&D I mean, everybody decides on the spot what to do next, so if they wanted to log the work they did, and the resources they created and used, and tie all that stuff together in value flows, they needed to create the whole process by themselves. 
 
-So we are working on designing [different types of recipes](Recipe_Types). They will not necessarily handle *really* chaotic R&D, but we want them to be able to handle the next stage: still R&D, but no longer quite so chaotic. When people have started to understand the patterns of R&D work. We want to be able people to be able to record that knowledge of how to do things in recipes, and generate plans for R&D work from those recipes.
+So we are working on designing [different types of recipes](Recipe-Types). They will not necessarily handle *really* chaotic R&D, but we want them to be able to handle the next stage: still R&D, but no longer quite so chaotic. When people have started to understand the patterns of R&D work. We want to be able people to be able to record that knowledge of how to do things in recipes, and generate plans for R&D work from those recipes.
 
 If we can get that to happen, then people will find on their My Work page new tasks that fit their skills. If they take one of those tasks, they will then find it in the section of What I’ve Been Working On. If they click on one of those processes, they can log their work.
 
