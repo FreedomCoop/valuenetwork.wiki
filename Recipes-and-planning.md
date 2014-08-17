@@ -24,6 +24,6 @@ So we are working on designing [different types of recipes](Recipe-Types). They 
 
 If we can get that to happen, then people will find on their My Work page new tasks that fit their skills. If they take one of those tasks, they will then find it in the section of What I’ve Been Working On. If they click on one of those processes, they can log their work.
 
-And the recipes become part of the community's documented knowledge of how to do things.
-
 That framework is also suitable for the kind of notification-based interactions that smart phones live on.
+
+And the recipes become part of the community's documented knowledge of how to do things.
