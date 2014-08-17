@@ -14,7 +14,7 @@ Don’t think of planning as this top-down command-and-control situation. The pl
 
 Some network member could create a plan, or plans could be created in meetings. The plans are created order-by-order, one at a time, so planning does not require this big upfront effort. Can be added as needed, whenever. Some time soon, we'll add re-planning when things go wrong. And that will happen event-by-event.
 
-The logic is pretty much the same as [Material Requirements Planning](http://en.wikipedia.org/wiki/Material_requirements_planning) (MRP), but it's event-driven, while the original MRP was an overnight batch job that planned everything at once. 
+The logic is pretty much the same as [Material Requirements Planning](http://en.wikipedia.org/wiki/Material_requirements_planning) (MRP), but it's event-driven, while the original MRP was an overnight batch job that planned everything at once. And it plans all of the work, equipment and space requirements, as well as materials.
 
 But all of the above requires recipes. The first recipes we created were wrong: they were manufacturing recipes when Sensorica, the first user network, was not ready for manufacturing. They were in a state of chaotic R&D.
 
