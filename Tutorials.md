@@ -8,5 +8,7 @@ Logging Financial and Material Contributions (to be done)
 
 Coordination of Work (to be done)
 
+The [NRP Overview](https://docs.google.com/presentation/d/1JEPsxJOjEMHNhvIGLXzcvovrpXqpoY75YaPHDKI0t9w/pub?start=false&loop=false&delayms=3000), while it is not exactly a tutorial, might also be useful.
+
 Sensorica's tutorials:
 http://valuenetwork.referata.com/wiki/SENSORICA_VAS_tutorials
