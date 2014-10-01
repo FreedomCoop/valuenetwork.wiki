@@ -1,6 +1,6 @@
 [Network Setup] (https://docs.google.com/presentation/d/1ztnDX-Cf-PmQPUNxAfntNBBpLH9mhsQ2lrJ77Ty8Plw/edit?usp=sharing)
 
-Planning Work (to be done)
+Planning Work (to be done). This [Recipe](https://docs.google.com/presentation/d/1iqVMCmEm5HANA57pcRNFemV2JXe3nXialtWZdf_Gxww/edit?usp=sharing) presentation is the start.
 
 [Logging Work] (https://docs.google.com/presentation/d/1YxPuis1_jbcSxUTqntd4ltBLg9IZP2oscE0Kovd15vo/edit#slide=id.g16fca5708_00)
 
