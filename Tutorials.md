@@ -6,7 +6,7 @@ Planning Work (to be done). This [Recipe presentation](https://docs.google.com/p
 
 Logging Financial and Material Contributions (to be done)
 
-Breaking news! Just in! [First draft Value Equation tutorial(https://docs.google.com/presentation/d/1h-t6p55KTK-zlXIH9gUG6TYiwj1ARk4dq0_Q9C5Wh80/edit?usp=sharing)
+Breaking news! Just in! [First draft Value Equation tutorial](https://docs.google.com/presentation/d/1h-t6p55KTK-zlXIH9gUG6TYiwj1ARk4dq0_Q9C5Wh80/edit?usp=sharing)
 
 Coordination of Work (to be done)
 
