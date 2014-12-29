@@ -15,6 +15,8 @@ Value network accounting is being developed in collaboration with [SENSORICA] (h
 
 [Value Streams](https://github.com/valnet/valuenetwork/wiki/Value-Streams)
 
+[Value Equations[(https://github.com/valnet/valuenetwork/wiki/Value-Equations)
+
 [Resource Types vs Resources](https://github.com/valnet/valuenetwork/wiki/Resource-Types-vs-Resources)
 
 [Core](https://github.com/valnet/valuenetwork/wiki/Core)
