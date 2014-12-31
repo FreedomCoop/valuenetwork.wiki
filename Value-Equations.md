@@ -2,7 +2,7 @@ We are working hard to finish the implementation of the first version of Value E
 
 We think they are a transformative idea: 
 * When a Value Network gets some income, the contributors decide amongst themselves, democratically, how it should be distributed. No boss.
-* The distribution is transparent in every detail, published for all to see. No secrets.
+* The distribution is transparent in every detail, published for all to see. Open-book accounting.
 
 The name and the idea arose out of SENSORICA. Here's some of [the history of both](http://valuenetwork.referata.com/wiki/The_Value_Equation#Background).
 
