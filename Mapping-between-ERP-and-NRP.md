@@ -28,9 +28,9 @@ NRP does Capacity Requirements Planning at the same time as Material Requirement
 
 ## Accounting
 
-Most ERP systems to Double Entry Accounting. What that means is that every Economic Event (often called a Transaction in ERP) generates at least two Journal Entries into at least two different General Ledger accounts. Those Journal Entries interpret the Event from the viewpoint of one party, The Enterprise.
+Most ERP systems do Double Entry Accounting. What that means is that every Economic Event (often called a Transaction in ERP) generates at least two Journal Entries into at least two different General Ledger accounts. Those Journal Entries interpret the Event from the viewpoint of one party, The Enterprise.
 
-Parties, companies, enterprises, etc. in ERP are Economic Agents in NRP. So are people and informal organizations and whole networks that have an identity.
+Parties, companies, enterprises, etc. in ERP are Economic Agents in NRP (nodes in the network). So are people and informal organizations and whole networks that have an identity.
 
 NRP keeps raw Economic Events, just as they happened, and keeps explicit which Agents were involved in each Event. So we can automatically generate all of the usual accounting reports, along with some new ones, from the viewpoint of any of the Agents in a network.
 
