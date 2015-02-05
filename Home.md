@@ -19,6 +19,8 @@ Value network accounting is being developed in collaboration with [SENSORICA] (h
 
 [Resource Types vs Resources](https://github.com/valnet/valuenetwork/wiki/Resource-Types-vs-Resources)
 
+[Mapping between ERP and NRP](https://github.com/valnet/valuenetwork/wiki/Mapping-between-ERP-and-NRP)
+
 [Core](https://github.com/valnet/valuenetwork/wiki/Core)
 
 [Roadmap](https://github.com/valnet/valuenetwork/wiki/Roadmap)
