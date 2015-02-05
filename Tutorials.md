@@ -1,16 +1,20 @@
-[Network Setup] (https://docs.google.com/presentation/d/1ztnDX-Cf-PmQPUNxAfntNBBpLH9mhsQ2lrJ77Ty8Plw/edit?usp=sharing)
+[Setup Organization](https://speakerdeck.com/mikorizal/nrp-organization-setup-tutorial)
 
-Planning Work (to be done). This [Recipe presentation](https://docs.google.com/presentation/d/1iqVMCmEm5HANA57pcRNFemV2JXe3nXialtWZdf_Gxww/edit?usp=sharing) is the start.
+[Setup Resource Types](https://speakerdeck.com/mikorizal/nrp-resource-type-setup-concepts-and-tutorial)
 
-[Logging Work] (https://docs.google.com/presentation/d/1YxPuis1_jbcSxUTqntd4ltBLg9IZP2oscE0Kovd15vo/edit#slide=id.g16fca5708_00)
+[Create Recipes](https://speakerdeck.com/mikorizal/nrp-recipe-concepts-and-tutorial) 
 
-Logging Financial and Material Contributions (to be done)
+[Plan Work](https://speakerdeck.com/mikorizal/nrp-planning-concepts-and-tutorial)
 
-[First draft Value Equation tutorial](https://docs.google.com/presentation/d/1h-t6p55KTK-zlXIH9gUG6TYiwj1ARk4dq0_Q9C5Wh80/edit?usp=sharing)
+[Log and Coordinate Work](https://speakerdeck.com/mikorizal/nrp-do-your-work-tutorial)
 
-Coordination of Work (to be done)
+[Supply - Purchasing and Funds](https://speakerdeck.com/mikorizal/nrp-supply-concepts-and-tutorial)
 
-The [NRP Overview](https://docs.google.com/presentation/d/1JEPsxJOjEMHNhvIGLXzcvovrpXqpoY75YaPHDKI0t9w/pub?start=false&loop=false&delayms=3000), while it is not exactly a tutorial, might also be useful.
+[Exchange Resources](https://speakerdeck.com/mikorizal/nrp-exchanging-resources-concepts-and-tutorial)
+
+[Distribute Income - Value Equation](https://speakerdeck.com/mikorizal/nrp-value-equation-concepts-and-tutorial)
+
+The [NRP Overview](https://speakerdeck.com/mikorizal/nrp-overview), while it is not exactly a tutorial, might also be useful.
 
 Sensorica's tutorials:
 http://valuenetwork.referata.com/wiki/SENSORICA_VAS_tutorials
