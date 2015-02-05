@@ -1,4 +1,4 @@
-This is a sketch for people who are familiar with ERP and MRP systems. If you have comments, put them in the issues.
+This is a sketch for people who are familiar with ERP and MRP systems. If you have comments, please put them in the issues and we will respond.
 
 ## Products and Inventory Items
 
