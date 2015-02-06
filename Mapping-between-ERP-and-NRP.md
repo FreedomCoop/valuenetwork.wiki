@@ -22,6 +22,8 @@ We also offer Workflow Recipes that transform the same resource through multiple
 
 NRP uses a pretty standard Material Requirements Planning algorithm, but includes all resources in the plan, not just materials. And it's not a batch job, like it is in some ERP systems: we run the MRP explosion for every order, and if the order gets changed, we re-explode the changes. So the resource plan is always up to date.
 
+*(Ooops - see issue #329 - we just removed that feature temporarily. It will be back.)*
+
 ## CRP
 
 NRP does Capacity Requirements Planning at the same time as Material Requirements Planning, but we don't do much with it yet. No resource levelling or anything like that. Eventually we will do finite capacity scheduling if anybody needs it.
