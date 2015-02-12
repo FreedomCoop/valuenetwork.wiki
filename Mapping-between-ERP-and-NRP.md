@@ -2,7 +2,7 @@ This is a sketch for people who are familiar with ERP and MRP systems. If you ha
 
 ## Organization
 
-This is the big difference. An ERP system, like the name Enterprise Resource Planning indicates, is for one Enterprise. The ERP system for an enterprise will include records for its direct customers and direct suppliers, and its employees, internal departments, projects. etc.
+This is the probably the biggest difference. An ERP system, like the name Enterprise Resource Planning indicates, is for one Enterprise. The ERP system for an enterprise will include records for its direct customers and direct suppliers, and its employees, internal departments, projects. etc.
 
 An NRP system, like the name Network Resource Planning says, is for networks. The network is composed of Agents, who can be individual people or organizations of any kind: a traditional company, an informal group, another network, a project with team members from many different organizations, etc. The same agent can be both a supplier and a customer to other agents: sometimes both a supplier and a customer to the same other agent.
 
