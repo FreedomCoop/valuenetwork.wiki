@@ -6,7 +6,7 @@ This is the probably the biggest difference. An ERP system, like the name Enterp
 
 An NRP system, like the name Network Resource Planning says, is for networks. The network is composed of Agents, who can be individual people or organizations of any kind. They can be a traditional company, an informal group, another network, a project with team members from many different organizations, etc. The same agent can be both a supplier and a customer to other agents: sometimes both a supplier and a customer to the same other agent.
 
-The agents can have traditional business relationships like employee, manager, etc. Or they can have any other relationships. Some we have seen include harvester, steward ,custodian and exchange firm.
+The agents can have traditional business relationships like employee, manager, etc. Or they can have any other relationships. Some we have seen include harvester, steward, custodian, and exchange firm.
 
 So you could map the organization of an ERP system into an NRP system just as it is, or you could expand your horizons. For example, your whole supply chain could be part of the same system.
 
