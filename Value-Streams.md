@@ -1,6 +1,6 @@
 This the first stab at explaining a valuable offshoot of the Value Accounting (NRP) app: Value Streams.
 
-**Update:** _We have everything in the required structures and logic to do this. We need mostly the ability to visualize it, which is coming..._
+**Update:** _We have everything in the required structures and logic to do this. We need mostly the ability to visualize it on the fly and publish as subscribable streams, which is coming..._
 
 Value Streams are the information streams that flow back and forth from one corner of a value network to another.
 
