@@ -1,4 +1,4 @@
-This the first stab at explaining a valuable offshoot of the Value Accounting app: Value Streams.
+This the first stab at explaining a valuable offshoot of the Value Accounting (NRP) app: Value Streams.
 
 **Update:** _We have everything in the required structures and logic to do this. We need mostly the ability to visualize it, which is coming..._
 
