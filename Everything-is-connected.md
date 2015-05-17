@@ -16,7 +16,7 @@ The Resources may be connected to Resource Types. The Resource Types may be conn
 
 Resource Types may be connected to Process Types and other Resource Types via Recipes. If one Agent wants to create a Resource that has a Recipe, they will need all of the inputs to the Recipe. Those inputs may be connected to sources that offer those Resource Types. Then they may become connected to Purchase Orders, and then to Receipts (Economic Events), and then to Payments (Economic Events). Those Payments may have come from contributors who may be compensated by the income derived from creating the Resource from the Recipe, and the income will be distributed back upstream to the contributors, who are all connected by Processes and Economic Events.
 
-How are all of these connections connected? By means of a model.
+How are all of these connections connected? By means of a model that connects everything.
 
 ![NRP core model](https://raw.github.com/valnet/valuenetwork/master/valuenetwork/site_media/media/photos/UMLdiagram.png)
 
