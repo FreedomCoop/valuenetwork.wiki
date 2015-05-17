@@ -1,6 +1,6 @@
 Everything is connected universally, but this page will focus on everything being connected in value networks. And in particular, in an NRP (valuenetwork software) system.
 
-Some people do not seem to understand why this system is designed the way it is. It is designed to connect everything that needs to be connected in value networks. "Needs to be connected" is defined by the needs of the networks that use the software, so it's not like your breakfast needs to be connected.
+Some people do not seem to understand why this system is designed the way it is. It is designed to connect everything that needs to be connected in value networks. "Needs to be connected" is defined by the needs of the networks that use the software, so your breakfast probably does not to be connected.
 
 A Resource is connected to the Economic Events that created or changed or used or consumed or bought or sold it.
 
