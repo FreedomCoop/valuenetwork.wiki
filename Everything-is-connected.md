@@ -20,4 +20,4 @@ How are all of these connections connected? By means of a model.
 
 It took a lot of work by a lot of people since about 1970 to design this model. And we are still working on it. The model is going into a new stage of design and development [here](https://github.com/openvocab/ovn).
 
-You can help.
+You can help, if you like that kind of work.
