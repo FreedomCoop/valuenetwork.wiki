@@ -17,3 +17,7 @@ Resource Types may be connected to Process Types and other Resource Types via Re
 How are all of these connections connected? By means of a model.
 
 ![NRP core model](https://raw.github.com/valnet/valuenetwork/master/valuenetwork/site_media/media/photos/UMLdiagram.png)
+
+It took a lot of work by a lot of people since about 1970 to design this model. And we are still working on it. The model is going into a new stage of design and development [here](https://github.com/openvocab/ovn).
+
+You can help.
