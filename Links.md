@@ -12,7 +12,7 @@ Extending REA from internal business systems into larger economic networks:
 
 [A semantic model for Internet supply chain collaboration](http://www.jeffsutherland.org/oopsla2000/mccarthy/mccarthy.htm) a little dated and most of the internal links are broken, but still useful
 
-[ISO Accounting and Economic Ontology based on REA](http://jtc1sc32.org/doc/N1051-1100/32N1083-CD15944-4-wg1n266.pdf)
+[ISO Accounting and Economic Ontology based on REA](http://ontolog.cim3.net/file/work/OntologyBasedStandards/2013-11-07_Ontology-based-Financial-Standards/REA-Ontology_ISO-15944-4--BillMcCarthy_20131107.pdf)
 
 [REA Beyond the Enterprise](https://googledrive.com/host/0BxlqOeaPnXHfSmxpd3ZXRVVMNkE/BeyondTheEnterprise.html)
 
