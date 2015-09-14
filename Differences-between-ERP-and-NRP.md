@@ -32,7 +32,7 @@ We also offer Workflow Recipes that transform the same resource through multiple
 
 NRP uses a pretty standard Material Requirements Planning algorithm, but includes all resources in the plan, not just materials. And it's not a batch job, like it is in some ERP systems: we run the MRP explosion for every order, and if the order gets changed, we re-explode the changes. So the resource plan is always up to date.
 
-*(Ooops - see issue #329 - we just removed that feature temporarily. It will be back.)*
+*(Ooops - see [issue #329](https://github.com/valnet/valuenetwork/issues/329) - we just removed that feature temporarily. It will be back.)*
 
 ## CRP
 
