@@ -16,9 +16,9 @@ Resource Types in NRP include the stuff that is often called Product Master or I
 
 NRP will keep an inventory of designs. Or cash in a bank account. 
 
-Mapping from an ERP system is pretty easy here: the Product or Item Masters become Resource Types, and the Inventory Items become Resources. (But probably some other things, too, depending on the ERP system's model.)
-
 The advantages of such a unification include the combined MRP and CRP (explained below) and the automatic generation of accounting reports. We find some disadvantages in our code (besides confusing people sometimes). Those disadvantages would be fixed if we did more subclassing, which we don't do, because we are using a relational database and it's ugly. We will do so in maybe version 2.0.
+
+Mapping from an ERP system is pretty easy here: the Product or Item Masters become Resource Types, and the Inventory Items become Resources. (But probably some other things, too, depending on the ERP system's model.)
 
 ## Bills of Material and Routings
 
@@ -36,7 +36,7 @@ NRP uses a pretty standard Material Requirements Planning algorithm, but include
 
 ## CRP
 
-NRP does Capacity Requirements Planning at the same time as Material Requirements Planning, but we don't do much with it yet. No resource levelling or anything like that. Eventually we will do finite capacity scheduling if anybody needs it.
+NRP does Capacity Requirements Planning at the same time as Material Requirements Planning, but we don't do much with it yet. No resource leveling or anything like that. Eventually we will do finite capacity scheduling if anybody needs it.
 
 ## Accounting
 
