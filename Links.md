@@ -6,6 +6,8 @@ Background of the REA (Resource, Event, Agent) model which this software is base
 
 [REA ontology paper](http://www.msu.edu/user/mccarth4/Alabama.doc)
 
+[Singapore REA Learning Tool](http://smu.sg/rea)
+
 Extending REA from internal business systems into larger economic networks:
 
 [Radically Distributed Supply Chain Systems](http://www.jeffsutherland.org/oopsla97/haugen.html)
