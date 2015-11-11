@@ -7,6 +7,9 @@ _See also [Roadmap](https://github.com/valnet/valuenetwork/wiki/Roadmap) and [is
 _(They can learn, but you are probably better...)_
 
 * Bring the Django code base up to the latest version, which as of this writing is 1.8.6, with 1.9 on tap. We're running on 1.4, which is officially no longer supported.
+* Get rid of all the Pinax dependencies.
+* Upgrade Bootstrap to the latest version or take a different approach to styling.
+    * In conjunction, unify all the CSS and make the style theme-able/skinnable.
 * Improving the open-source-project features of the project, making it easier and more attractive to new programmers. For example:
     * Installation and deployment packaging and scripts (maybe Docker?).
         * Or study and help us evolve into a [12-factor app](http://12factor.net/)?
