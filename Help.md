@@ -6,9 +6,11 @@ _See also [Roadmap](https://github.com/valnet/valuenetwork/wiki/Roadmap) and [is
 
 _(They can learn, but you are probably better...)_
 
+* Bring the Django code base up to the latest version, which as of this writing is 1.8.6, with 1.9 on tap. We're running on 1.4, which is officially no longer supported.
 * Improving the open-source-project features of the project, making it easier and more attractive to new programmers. For example:
     * Installation and deployment packaging and scripts (maybe Docker?).
         * Or study and help us evolve into a [12-factor app](http://12factor.net/)?
+    * API using Django-RestFramework, to be used by the emerging [ValueFlows ecosystem](https://valueflo.ws/) as well as one or more new UI project(s).
     * Developer doc (using [Readthedocs](https://readthedocs.org/)).
     * More regression tests (see [existing tests](https://github.com/valnet/valuenetwork/tree/master/valuenetwork/valueaccounting/tests)). Not so necessary for others to do, but a good way to learn the internals.
     * Contributor guide.
