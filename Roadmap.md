@@ -39,7 +39,7 @@
 * Start to implement pieces of a [hypergraphic UI](https://docs.google.com/drawings/d/14Ochj955jSTm2Upoa5VK6YfWkSlFGVWIEBdJ1WSJuxE/edit?usp=sharing). 
 
 **Longer term:**
-* Create a common vocabulary and protocol to internetwork nodes (where a network becomes a node on a higher level map) in a federated value system to communicate and transact with one another. [started: https://github.com/openvocab/ovn ]
+* Create a common vocabulary and protocol to internetwork nodes (where a network becomes a node on a higher level map) in a federated value system to communicate and transact with one another. [started: https://valueflo.ws/ ]
 * Convert the valueaccounting Django app to another platform to test the protocol between platforms and serve as a proof of concept of a language and framework neutral accounting design.
     * This idea has been changed from "another platform" to "a completely different architecture": a decentralized network of collaborating apps that can be implemented in different ways. See [Open Apps Ecosystem](https://github.com/open-app/core).
 
