@@ -10,7 +10,7 @@ _(They can learn, but you are probably better...)_
 * Get rid of all the Pinax dependencies.
 * Upgrade Bootstrap to the latest version or take a different approach to styling.
     * In conjunction, unify all the CSS and make the style theme-able/skinnable.
-* Improving the open-source-project features of the project, making it easier and more attractive to new programmers. For example:
+* Improve the open-source-project features of the project, making it easier and more attractive to new programmers. For example:
     * Installation and deployment packaging and scripts (maybe Docker?).
         * Or study and help us evolve into a [12-factor app](http://12factor.net/)?
     * API using Django-RestFramework, to be used by the emerging [ValueFlows ecosystem](https://valueflo.ws/) as well as one or more new UI project(s).
