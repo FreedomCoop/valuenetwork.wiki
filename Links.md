@@ -18,7 +18,7 @@ Extending REA from internal business systems into larger economic networks:
 
 [McCarthy slide deck](http://ontolog.cim3.net/file/work/OntologyBasedStandards/2013-11-07_Ontology-based-Financial-Standards/REA-Ontology_ISO-15944-4--BillMcCarthy_20131107.pdf)
 
-[REA Beyond the Enterprise](https://googledrive.com/host/0BxlqOeaPnXHfSmxpd3ZXRVVMNkE/BeyondTheEnterprise.html)
+[REA Beyond the Enterprise](http://mikorizal.org/BeyondTheEnterprise.html)
 
 Besides REA, the other main core concept is [dependent demand](http://hillside.net/plop/plop97/Proceedings/haugen.pdf). We do event-driven Resource Requirements Planning based on that pattern.
 
