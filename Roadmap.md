@@ -1,3 +1,11 @@
+* The roadmap below is in process of being rethought and rewritten.
+    * A [new API](https://github.com/valnet/valuenetwork/tree/master/valuenetwork/api) is under construction, using [Django Rest Framework](http://www.django-rest-framework.org/).
+    * A new user interface is underconstruction in a [fork](https://github.com/Sensorica/valuenetwork).
+
+More to come...
+
+
+The old roadmap:
 * Deploy on Web server so SENSORICA members can experiment with it. 
 [done: http://valnet.webfactional.com/ ]
 * Import SENSORICA spreadsheet data. [done]
