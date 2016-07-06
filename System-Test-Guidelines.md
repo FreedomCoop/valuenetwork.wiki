@@ -1,4 +1,4 @@
-(This test scenario assumes there is already some data in the database.  If not, you will have to add more than specified here.)
+(This test scenario assumes there is already some data in the database.  If not, you probably will have to add more than specified here.)
 
 1. Organization setup
   * Create a  new project or other group for your test data. Make it a context agent.  (Organization tab)
@@ -14,3 +14,7 @@
   * Create a resource for the new resource type.
   * Change the resource from the Resource page.
   * Add a new location. (Locations link on Inventory tab, then Create New Location link)
+
+3. Supply
+  * Create a new purchase exchange.  (Supply, pick type Purchase and Create Exchange)
+    * Use your project as context; save left side; try each button on the right: new transfer, new commitment, work event, then edit and delete one of them.  On the transfer, create a new resource that can be consumed later as a component input to a process.
