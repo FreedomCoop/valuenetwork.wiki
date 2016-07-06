@@ -1,8 +1,7 @@
 1. Organization setup
   * Create a  new project or other group for your test data. Make it a context agent.  (Organization tab)
   * Create a new agent, and a new user for that agent.
-  * Associate you and the new agent to the new project.  (Maintain Associations)
-  * Make a membership request.  
+  * Associate you and the new agent to the new project.  (Maintain Associations) 
   * Make sure the Organization and All Agents pages are good.
   * Pop into all the links on both of those pages and make sure they look ok.
 
