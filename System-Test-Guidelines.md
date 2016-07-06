@@ -1,3 +1,5 @@
+(This test scenario assumes there is already some data in the database.  If not, you will have to add more than specified here.)
+
 1. Organization setup
   * Create a  new project or other group for your test data. Make it a context agent.  (Organization tab)
   * Create a new agent, and a new user for that agent.
