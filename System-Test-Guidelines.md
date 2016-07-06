@@ -16,5 +16,6 @@
   * Add a new location. (Locations link on Inventory tab, then Create New Location link)
 
 3. Supply
-  * Create a new purchase exchange.  (Supply, pick type Purchase and Create Exchange)
+  * Create a new purchase exchange.  (Supply tab, pick type Purchase and Create Exchange)
     * Use your project as context; save left side; try each button on the right: new transfer, new commitment, work event, then edit and delete one of them.  On the transfer, create a new resource that can be consumed later as a component input to a process.
+  * Click into it from the report. (Supply tab, Exchange List)
