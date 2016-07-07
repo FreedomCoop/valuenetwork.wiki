@@ -83,7 +83,7 @@
   * Go to Demand and Exchange List, click into the sale exchange you just made.
   * Make a small change to the left side and save it.
 
-1. Distribute some income.
+1. Create a Value Equation
   * Go to Distribution tab, click Create Value Equation, then Create New Value Equation
   * Name it, pick your project, take Straight Percentage, save
   * Take the Change button, make a minor change, and save
@@ -96,8 +96,11 @@
       * Choose Time Contribution, One Distribution, change equation to quantity * 100 (or some number less than the sale price), save
       * Click Test Rule and make sure some data displays
   * Click Make This Live, you should see it on the value equation list page
-  * Click Value Equation Sandbox next to your new value equation
-  *
+
+1. Distribute some income
+  * Click Value Equation Sandbox next to your new value equation (Distribution tab)
+  * Enter an amount to distribute, select the delivery event you created in your sale
+  * See if your results make sense
 
 
 
