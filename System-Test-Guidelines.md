@@ -72,16 +72,33 @@
   * Log work on a process, just see if it goes to the process (My Work tab)
 
 1. Sell what you made
-  * Go to Demand page, go to Exchange Without Order
+  * Go to Demand page, go to Exchange Without Order (Freedom Coop Sale type)
   * Pick your project, enter a date and Save Changes
-  * On the right side, log a New Commitment in one of the sections
+  * On the right side, log a New Commitment in the Delivery section
   * Create a transfer for your commitment, using the Transfer This button
-  * Create a transfer without a commitment in the other section
+    * For the Resource Transferred, pick the one you created
+  * Create a transfer without a commitment in the Payment section
+    * Make sure that Can Be Distributed In a Value Equation is checked
   * Log a work event (the work you did making the sale)
   * Go to Demand and Exchange List, click into the sale exchange you just made.
   * Make a small change to the left side and save it.
 
-1. 
+1. Distribute some income.
+  * Go to Distribution tab, click Create Value Equation, then Create New Value Equation
+  * Name it, pick your project, take Straight Percentage, save
+  * Take the Change button, make a minor change, and save
+  * Add a bucket
+    * Sequence 1, name, 10% to distribution agent Freedom Coop (will go directly to FC off the top)
+    * Click Change, make a small change and save
+  * Add another bucket
+    * Sequence 2, name, 90%, filter method: Shipment or Delivery (no distribution agent), save
+    * Add a Bucket Rule
+      * Choose Time Contribution, One Distribution, change equation to quantity * 100 (or some number less than the sale price), save
+      * Click Test Rule and make sure some data displays
+  * Click Make This Live, you should see it on the value equation list page
+  * Click Value Equation Sandbox next to your new value equation
+  *
+
 
 
   
