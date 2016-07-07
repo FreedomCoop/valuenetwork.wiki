@@ -42,6 +42,8 @@
   * Click into Plan Work Using Recipe, go back
   * Click into Log Non-production Work
     * Add a time contribution, view report
+  * Add a to-do (All Work tab, towards the bottom, assign to yourself)
+  * Change the to-do, then finish it (Change button, Done button)
   * Go to your test process (All Work tab, click on your process)
     * Add a requirement to one of the sections
     * Log a process output
