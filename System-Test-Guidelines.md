@@ -1,5 +1,7 @@
 (This test scenario assumes there is already some data in the database.  If not, you probably will have to add more than specified here.)
 
+1. Log in and make sure you are in the Node Admin App.
+
 1. Organization setup
   * Create a  new project or other group for your test data. Make it a context agent.  (Organization tab)
   * Create a new agent, and a new user for that agent.
@@ -8,24 +10,45 @@
   * Pop into all the links on both of those pages and make sure they look ok.
 
 2. Resource setup
-  * Create a new resource type (one that could be created in a process). (Inventory tab, Resource Types)
+  * Create a new resource type (one that could be created in a process) (Inventory tab, Resource Types)
   * Change the resource type from the Resource Type page.
   * Make sure the Inventory, Resource Types pages look ok, filter ok.
-  * Create a resource for the new resource type.
-  * Change the resource from the Resource page.
-  * Add a new location. (Locations link on Inventory tab, then Create New Location link)
+  * Create a resource for the new resource type
+  * Change the resource from the Resource page
+  * Add a new location (Locations link on Inventory tab, then Create New Location link)
 
 3. Supply
   * Create a new purchase exchange.  (Supply tab, pick type Purchase and Create Exchange)
-    * Use your project as context; save left side; try each button on the right: new transfer, new commitment, work event, then edit and delete one of them.  On the transfer, create a new resource that can be consumed later as a component input to a process.
-  * Click into it from the report. (Supply tab, Exchange List)
-  * Try filtering the report.
+    * Use your project as context; save left side; try each button on the right: new transfer, new commitment, work event, then edit and delete one of them.  On the transfer, create a new resource that can be consumed later as a component input to a process
+  * Click into it from the report (Supply tab, Exchange List)
+  * Try filtering the report
 
 4. Demand
   * Create a customer order (Demand tab, Create Customer Order)
-  * Create a work order and process (Demand tab, Plan Work)  [Recipes are not in use yet.]
-    * Take Self Employed Project pattern, choose some resource types, name the process
+  * Create a work order and process (Demand tab, Plan Work) 
+    * Take Self Employed Project pattern, choose something from each section, name the process
   * Change the work order (Demand tab, choose the work order)
     * Change process plan
-    * Add a deliverable
+    * Add a deliverable [needs more data setup?]
+  * Click into Fulfill This Order for the customer order you created, take a look, take Go To Order
+  * On the order page, add a process to produce the output
+  * Go back and Delete the customer order (Demand tab), don't worry about the warning
+  * Click into Plan Work Using Recipe  [Recipes are not in use yet by FC but it should not give an error.]
+
+5. Do some work 
+  * Go to the All Work page, try the filters
+  * Find your test process, add some notes  (All Work tab, Notes and Dates)
+  * Click into Plan Work, go back
+  * Click into Plan Work Using Recipe, go back
+  * Click into Log Non-production Work
+    * Add a time contribution, view report
+  * Go to your test process (All Work tab, click on your process)
+    * Add a requirement to one of the sections
+    * Log a process output
+    * Log an unplanned output
+    * Commit to a task (I'll Work on This Later button)
+    * Log some work (I Did Some Work On This button)
+    * If you can see Use, Consume, or Cite sections, try them out.
+
+  
   
