@@ -78,6 +78,10 @@
   * Create a transfer for your commitment, using the Transfer This button
   * Create a transfer without a commitment in the other section
   * Log a work event (the work you did making the sale)
+  * Go to Demand and Exchange List, click into the sale exchange you just made.
+  * Make a small change to the left side and save it.
+
+1. 
 
 
   
