@@ -42,8 +42,10 @@
   * Click into Plan Work Using Recipe, go back
   * Click into Log Non-production Work
     * Add a time contribution, view report
-  * Add a to-do (All Work tab, towards the bottom, assign to yourself)
-  * Change the to-do, then finish it (Change button, Done button)
+  * Add a to-do (All Work tab, towards the bottom)
+    * Assign to yourself
+    * Change the to-do, then finish it (Change button, Done button)
+    * Try the Unfinished To-do's and Finished To-do's links
   * Go to your test process (All Work tab, click on your process)
     * Add a requirement to one of the sections
     * Log a process output
@@ -53,7 +55,10 @@
     * If you can see Use, Consume, or Cite sections, try them out
     * Change something on the process (Change button)
     * Finish and then Unfinish the process (Finish button)
-    * Try out one edit and one delete button on a commitment and a logged event
-
+    * Try out one edit and one delete button on a commitment and on a logged event
+  * Go to the My Work page (My Work tab)
+  * Try the links at the top and the Log Non-production Work button
+  * Add a To-do (My Work tab, on the right)
+  
   
   
