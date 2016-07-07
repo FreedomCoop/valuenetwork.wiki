@@ -6,6 +6,7 @@
   * Create a  new project or other group for your test data. Make it a context agent.  (Organization tab)
   * Create a new agent, and a new user for that agent.
   * Associate you and the new agent to the new project.  (Maintain Associations) 
+  * Also associate a customer to your project.  (Maintain Associations)
   * Make sure the Organization and All Agents pages are good.
   * Pop into all the links on both of those pages and make sure they look ok.
 
@@ -32,12 +33,12 @@
     * Add a deliverable [needs more data setup?]
   * Click into Fulfill This Order for the customer order you created, take a look, take Go To Order
   * On the order page, add a process to produce the output
-  * Go back and Delete the customer order (Demand tab), don't worry about the warning
+  * Go back and Delete the customer order (Demand tab), click through the warning
   * Click into Plan Work Using Recipe  [Recipes are not in use yet by FC but it should not give an error.]
 
 5. Do some work as a node admin
   * Go to the All Work page, try the filters
-  * Find your test process, add some notes  (All Work tab, Notes and Dates)
+  * Find your test process from the work order, add some notes  (All Work tab, Notes and Dates)
   * Click into Plan Work, go back
   * Click into Plan Work Using Recipe, go back
   * Click into Log Non-production Work
@@ -48,14 +49,16 @@
     * Try the Unfinished To-do's and Finished To-do's links
   * Go to your test process (All Work tab, click on your process)
     * Add a requirement to one of the sections
-    * Log a process output
+    * Log a process planned output, put into inventory
     * Log an unplanned output
     * Commit to a task (I'll Work on This Later button)
     * Log some work (I Did Some Work On This button)
-    * If you can see Use, Consume, or Cite sections, try them out
+    * If you can see Use, Consume, or Cite sections, try them out (hopefully you can see what you purchased)
     * Change something on the process (Change button)
     * Finish and then Unfinish the process (Finish button)
     * Try out one edit and one delete button on a commitment and on a logged event
+  * Go to the Inventory page and look for the resource you created in the process (Inventory tab)
+  * Click into the resource and look at the Event History and Incoming Value Flow
   * Go to the My Work page (My Work tab)
   * Try the links at the top and the Log Non-production Work button
   * Add a To-do (My Work tab, on the right)
@@ -63,9 +66,19 @@
     * Change the to-do, then finish it (Change button, Done button)
     * Add a to-do and delete it (Delete button)
   * Commit to a task (My Work tab, look for Take a Task buttons)
-  * For a task you are already working on, take Work Now button, start timer, add description, stop timer after at least a minute, save and close.
+  * For a task you are already working on, take Work Now button, start timer, add description, stop timer after at least a minute, save and close
   * Unassign a task (My Work tab)
   * Close a task (My Work tab)
- 
+  * Log work on a process, just see if it goes to the process (My Work tab)
+
+1. Sell what you made
+  * Go to Demand page, go to Exchange Without Order
+  * Pick your project, enter a date and Save Changes
+  * On the right side, log a New Commitment in one of the sections
+  * Create a transfer for your commitment, using the Transfer This button
+  * Create a transfer without a commitment in the other section
+  * Log a work event (the work you did making the sale)
+
+
   
   
