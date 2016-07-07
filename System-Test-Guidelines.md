@@ -35,7 +35,7 @@
   * Go back and Delete the customer order (Demand tab), don't worry about the warning
   * Click into Plan Work Using Recipe  [Recipes are not in use yet by FC but it should not give an error.]
 
-5. Do some work 
+5. Do some work as a node admin
   * Go to the All Work page, try the filters
   * Find your test process, add some notes  (All Work tab, Notes and Dates)
   * Click into Plan Work, go back
@@ -59,6 +59,10 @@
   * Go to the My Work page (My Work tab)
   * Try the links at the top and the Log Non-production Work button
   * Add a To-do (My Work tab, on the right)
-  
+    * Assign to yourself
+    * Change the to-do, then finish it (Change button, Done button)
+    * Add a to-do and delete it (Delete button)
+  * Commit to a task (My Work tab, look for Take a Task buttons)
+  *  
   
   
