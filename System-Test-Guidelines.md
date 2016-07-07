@@ -52,7 +52,7 @@
     * Log a process planned output, put into inventory
     * Log an unplanned output
     * Commit to a task (I'll Work on This Later button)
-    * Log some work (I Did Some Work On This button)
+    * Log a couple work contributions (I Did Some Work On This button)
     * If you can see Use, Consume, or Cite sections, try them out (hopefully you can see what you purchased)
     * Change something on the process (Change button)
     * Finish and then Unfinish the process (Finish button)
@@ -79,6 +79,7 @@
     * For the Resource Transferred, pick the one you created
   * Create a transfer without a commitment in the Payment section
     * Make sure that Can Be Distributed In a Value Equation is checked
+    * Enter a small test amount of FairCoin, but not too small as it will be divided up later
   * Log a work event (the work you did making the sale)
   * Go to Demand and Exchange List, click into the sale exchange you just made.
   * Make a small change to the left side and save it.
@@ -100,7 +101,15 @@
 1. Distribute some income
   * Click Value Equation Sandbox next to your new value equation (Distribution tab)
   * Enter an amount to distribute, select the delivery event you created in your sale
-  * See if your results make sense
+  * See if your results make sense (if it doesn't, it could be that all your test data does not inter-relate properly, check all of that first)
+    * You should see Freedom Coop getting 10%, and you getting the rest for your work on your process that created the resource that was sold
+  * If everything looks OK in the sandbox, you can continue on, click Distribute Income link.
+     * Select your receipt from the customer to be distributed (from your sale)
+     * Select your delivery to the customer in your bucket filter (from your sale)
+  * Click Test Distribution Here First, and see if the results make sense (to make sure you chose right)
+  * If so, click Distribute Income, and look at the distribution that was created
+
+  
 
 
 
