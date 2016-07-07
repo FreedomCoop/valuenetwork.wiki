@@ -112,6 +112,27 @@
   * Check the FairCoin addresses to see if they have the right amounts (Distribution tab, Virtual Accounts link)
   * Take a look at the Distributions report, find and click into your distribution (Distribution tab, Distributions link)
 
+1. Go to the Coop Worker app  (Upper right menu dropdown, Coop Work App)
+
+1. Go to the My Profile page 
+  * Check all the skills, and Save
+  * Click Change for Personal Information, make a small change and save
+  * Upload some picture
+
+1. Go to the Map page
+  * Add a location for your work, if you don't have one
+  * Change your location
+
+1. Go to the Non-process Logging page (for non-project work like call center work)
+  * Log some work and save
+
+1. Go to the Process Logging page (for project work)
+  * 
+
+
+1. Log out, go to the 
+
+
 
   
 
