@@ -108,6 +108,9 @@
      * Select your delivery to the customer in your bucket filter (from your sale)
   * Click Test Distribution Here First, and see if the results make sense (to make sure you chose right)
   * If so, click Distribute Income, and look at the distribution that was created
+  * Check your email, you probably got a notification of a distribution
+  * Check the FairCoin addresses to see if they have the right amounts
+
 
   
 
