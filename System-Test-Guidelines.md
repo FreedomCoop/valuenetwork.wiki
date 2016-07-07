@@ -5,6 +5,7 @@
 1. Organization setup
   * Create a  new project or other group for your test data. Make it a context agent.  (Organization tab)
   * Create a new agent, and a new user for that agent.
+  * Request a FairCoin address for that agent.
   * Associate you and the new agent to the new project.  (Maintain Associations) 
   * Also associate a customer to your project.  (Maintain Associations)
   * Make sure the Organization and All Agents pages are good.
@@ -109,7 +110,8 @@
   * Click Test Distribution Here First, and see if the results make sense (to make sure you chose right)
   * If so, click Distribute Income, and look at the distribution that was created
   * Check your email, you probably got a notification of a distribution
-  * Check the FairCoin addresses to see if they have the right amounts
+  * Check the FairCoin addresses to see if they have the right amounts (Distribution tab, Virtual Accounts link)
+  * Take a look at the Distributions report, find and click into your distribution (Distribution tab, Distributions link)
 
 
   
