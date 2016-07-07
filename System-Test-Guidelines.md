@@ -19,3 +19,13 @@
   * Create a new purchase exchange.  (Supply tab, pick type Purchase and Create Exchange)
     * Use your project as context; save left side; try each button on the right: new transfer, new commitment, work event, then edit and delete one of them.  On the transfer, create a new resource that can be consumed later as a component input to a process.
   * Click into it from the report. (Supply tab, Exchange List)
+  * Try filtering the report.
+
+4. Demand
+  * Create a customer order (Demand tab, Create Customer Order)
+  * Create a work order and process (Demand tab, Plan Work)  [Recipes are not in use yet.]
+    * Take Self Employed Project pattern, choose some resource types, name the process
+  * Change the work order (Demand tab, choose the work order)
+    * Change process plan
+    * Add a deliverable
+  
