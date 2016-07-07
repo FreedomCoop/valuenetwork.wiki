@@ -63,6 +63,9 @@
     * Change the to-do, then finish it (Change button, Done button)
     * Add a to-do and delete it (Delete button)
   * Commit to a task (My Work tab, look for Take a Task buttons)
-  *  
+  * For a task you are already working on, take Work Now button, start timer, add description, stop timer after at least a minute, save and close.
+  * Unassign a task (My Work tab)
+  * Close a task (My Work tab)
+ 
   
   
