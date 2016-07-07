@@ -48,7 +48,10 @@
     * Log an unplanned output
     * Commit to a task (I'll Work on This Later button)
     * Log some work (I Did Some Work On This button)
-    * If you can see Use, Consume, or Cite sections, try them out.
+    * If you can see Use, Consume, or Cite sections, try them out
+    * Change something on the process (Change button)
+    * Finish and then Unfinish the process (Finish button)
+    * Try out one edit and one delete button on a commitment and a logged event
 
   
   
