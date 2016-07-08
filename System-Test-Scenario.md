@@ -4,7 +4,7 @@
 
 1. Organization setup
   * Create a  new project or other group for your test data. Make it a context agent.  (Organization should be the first tab.)
-  * Create a new coop worker agent, and a new user for that agent.  Remember the new user's password.
+  * Create a new coop worker agent, and a new user for that agent.  Remember the new user's userid and password.
   * Associate agents to your new project (Maintain Associations)
     * Associate you and the new agent to the new project as self employed workers.  
     * Associate a customer to your project. 
