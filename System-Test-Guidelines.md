@@ -1,14 +1,15 @@
 (This test scenario assumes there is already some data in the database.  If not, you probably will have to add more than specified here.)
 
-1. Log in and make sure you are in the Node Admin App.
+1. Log in and make sure you are in the Node App. (You will see Organization tab.)
 
 1. Organization setup
-  * Create a  new project or other group for your test data. Make it a context agent.  (Organization tab)
-  * Create a new agent, and a new user for that agent.
-  * Associate you and the new agent to the new project.  (Maintain Associations) 
-  * Also associate a customer to your project.  (Maintain Associations)
+  * Create a  new project or other group for your test data. Make it a context agent.  (Organization should be the first tab.)
+  * Create a new coop worker agent, and a new user for that agent.  Remember the new user's password.
+  * Associate agents to your new project (Maintain Associations)
+    * Associate you and the new agent to the new project as self employed workers.  
+    * Associate a customer to your project. 
   * Make sure the Organization and All Agents pages are good.
-  * Pop into all the links on both of those pages and make sure they look ok.
+  * Pop into the top links on both of those pages and make sure they look ok.
 
 2. Resource setup
   * Create a new resource type (one that could be created in a process) (Inventory tab, Resource Types)
@@ -71,7 +72,31 @@
   * Close a task (My Work tab)
   * Log work on a process, just see if it goes to the process (My Work tab)
 
-1. Sell what you made
+1. Log out.  Log in as the new coop worker user you created.  Make sure you are in the Coop Worker app.  (Non-process Logging should be the first tab.)
+
+1. Go to the My Profile page 
+  * Check all the skills, and Save
+  * Click Change for Personal Information, make a change and save
+  * Upload some picture
+
+1. Go to the Map page
+  * Add a location for your work
+  * Change your location
+
+1. Go to the Non-process Logging page (for non-project work like call center work)
+  * Log some work and save
+
+1. Go to the Process Logging page (for project work)
+  * On the right, commit to a task using the Take This Task button
+  * For a task you are already working on, take Work Now button, just make sure you get to the page.
+  * Unassign a task (Process Logging tab)
+  * Close a task (Process Logging tab)
+  * Log work on the process created earlier (Process Logging tab)
+    * Log some work (I Did Some Work On This button)
+
+1. Log out, log back in as yourself (a node admin user).
+
+1. Sell what you and your colleague made
   * Go to Demand page, go to Exchange Without Order (Freedom Coop Sale type)
   * Pick your project, enter a date and Save Changes
   * On the right side, log a New Commitment in the Delivery section
@@ -111,32 +136,3 @@
   * Check your email, you probably got a notification of a distribution
   * Check the FairCoin addresses to see if they have the right amounts (Distribution tab, Virtual Accounts link)
   * Take a look at the Distributions report, find and click into your distribution (Distribution tab, Distributions link)
-
-1. Go to the Coop Worker app  (Upper right menu dropdown, Coop Work App)
-
-1. Go to the My Profile page 
-  * Check all the skills, and Save
-  * Click Change for Personal Information, make a small change and save
-  * Upload some picture
-
-1. Go to the Map page
-  * Add a location for your work, if you don't have one
-  * Change your location
-
-1. Go to the Non-process Logging page (for non-project work like call center work)
-  * Log some work and save
-
-1. Go to the Process Logging page (for project work)
-  * 
-
-
-1. Log out, go to the 
-
-
-
-  
-
-
-
-  
-  
