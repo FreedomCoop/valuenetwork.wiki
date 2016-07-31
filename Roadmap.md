@@ -18,6 +18,7 @@ _(Move items to the correct section in priority order. Add items as needed.)_
     * Freedom Coop administrators
     * Project managers
     * Freedom Coop members
+    * New members who are working for their membership before they have fulfilled their work requirement
     * Project participants who are not Freedom Coop members. See discussion on FreedomCoopLaunch pad.
 * Integrate or interface with GestioCI for invoicing
 * Translate UI labels
