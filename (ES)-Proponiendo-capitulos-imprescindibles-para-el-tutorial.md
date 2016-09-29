@@ -9,7 +9,8 @@ Sin embargo, el recorrido que ha seguido el usuario para interesarse por freedom
 -Gestion de presupuestos y financiaciones conjuntas.
 -Vincular oferta con demanda, procesos de pago, formalizar una factura.
 -contratacion de personal y alta temporal como trabajador por cuenta ajena?? (algunas facturas, van asociadas a la contracion temporal por obras y servicios) vamos a dar este servicio? (Sino se puede externalizar con factoo.es o similares).
--valoracion de peticion de nuevos usos de ocp y estudio de requisitos para su desarrollo o implementacion.
+-valoracion de peticion de nuevos usos de OCP y estudio de requisitos para su desarrollo o implementacion.
+(A priori pienso es necesario plantear el uso de contratos, quizas incluso del tipo inteligentes o basados en blockchain, y las firmas digitales cuanto menos para dar seguridad al responsable de compras y tesoro).
 
 
 4-Nodos, colectivos, grupos, organizaciones y cooperativas. 
