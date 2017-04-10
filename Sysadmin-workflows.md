@@ -112,7 +112,7 @@ $ git reflog
 
 ```
 $ git pull (or git fetch & git merge)
-(env)$ pip install --update -r requirements.txt --trusted-host dist.pinaxproject.com
+(env)$ pip install --upgrade -r requirements.txt --trusted-host dist.pinaxproject.com
 (env)$ python manage.py makemigrations --dry-run
 (env)$ python manage.py migrate
 (env)$ python manage.py check
