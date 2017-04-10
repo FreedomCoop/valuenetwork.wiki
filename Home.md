@@ -8,3 +8,6 @@ See the pages at the left for the wiki pages inherited from the original NRP sof
 
 [OCP User Manual](https://github.com/FreedomCoop/valuenetwork/wiki/Guide)
 
+[How FairCoins work in OCP](https://github.com/FreedomCoop/valuenetwork/wiki/How-FairCoins-work-in-OCP)
+
+[Sysadmin workflows](https://github.com/FreedomCoop/valuenetwork/wiki/Sysadmin-workflows)
