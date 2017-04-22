@@ -66,6 +66,12 @@ $ python manage.py shell_plus
 >>> fas = EconomicResource.objects.filter(digital_currency_address__isnull=False)
 >>> addresses = fas.values_list('digital_currency_address', flat=True)
 ```
+- In some cases, you'll need to know transactions in "new" or "external" state:
+```
+$ python manage.py shell_plus
+>>> new_tx = EconomicEvent.objects.filter(digital_currency_tx_state="new")
+>>> external_tx = EconomicEvent.objects.filter(digital_currency_tx_state="external")
+```
 
 # Workflows upgrading django version
 
