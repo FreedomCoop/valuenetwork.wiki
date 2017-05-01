@@ -7,6 +7,6 @@ These indirect links sometimes confuse people who are used to conventional proje
 Here's somebody writing about the same tradeoffs in workflow systems:
 http://bionics.it/posts/workflows-dataflow-not-task-deps
 
-[Process flow diagrams](https://en.wikipedia.org/wiki/Process_flow_diagram) usually specify the resources flowing between processes rather than just an arrow to the next or previous process.
+[Process flow diagrams](https://en.wikipedia.org/wiki/Process_flow_diagram) usually specify the resources flowing between processes rather than just an arrow to the next or previous process. This is true even when the process flows are tightly coupled by physical pipes. It's not just process 1, process 2, process 3.
 
 ![power plant flows](http://darsi.org/wp-content/uploads/images-of-power-plant-process-flow-diagram-diagrams-2.jpg)
