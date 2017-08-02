@@ -5,8 +5,9 @@
 sudo /etc/init.d/daemon_service status
 electrum-fair daemon status
 vim ~/.electrum-fair/daemon.log #daemon wallet log
-vim [installation dir]/valuenetwork/faircoins.log #ocp faircoin log
-vim [installation dir]/valuenetwork/faircoin_nrp/daemon/daemon.log #daemon_service log
+vim [installation dir]/faircoin/daemon/daemon.log #daemon_service log
+vim [installation dir]/faircoin/faircoin.log #ocp faircoin log
+vim [installation dir]/faircoin/faircoin_cron.log #ocp cron faircoin log
 ```
 - In case you need to check number of addresses in the wallet:
 ```
@@ -15,7 +16,7 @@ electrum-fair listaddresses | wc -l
 - In case you need to check if db addresses are in the wallet and which deterministic order they have:
 ```
 electrum-fair listaddresses > wallet_addresses.txt
-echo "select digital_currency_address from valueaccounting_economicresource;" | psql ocpdb > db_addresses.txt
+echo "select address from faircoin_faircoinaddress;" | psql ocpdb > db_addresses.txt
 ```
 and compare both lists. Possible howto:
 ```
@@ -53,24 +54,24 @@ This will give db addresses not in wallet, and the deterministic order in wallet
 0. Put a candle to your favorite sysadmin god ;-)
 1. Stop the service
 2. Rename the wallet for backup (it's in ~/electrum-fair/wallets/)
-3. Start the service (this creates an empty wallet)
+3. Create new wallet: electrumfair create
 4. There's a script called `gen_address.sh` which generates 500 addresses Change the number to your needs.
 
 - If you need to know the addresses in the db:
 ```
-$ echo "select digital_currency_address from valueaccounting_economicresource;" | psql [db name] | sed '/^\s*$/d'
+$ echo "select address from faircoin_faircoinaddress;" | psql [db name] | sed '/^\s*$/d'
 ```
 or
 ```
 $ python manage.py shell_plus
->>> fas = EconomicResource.objects.filter(digital_currency_address__isnull=False)
->>> addresses = fas.values_list('digital_currency_address', flat=True)
+>>> fas = FaircoinAddress.objects.filter(address__isnull=False)
+>>> addresses = fas.values_list('address', flat=True)
 ```
 - In some cases, you'll need to know transactions in "new" or "external" state:
 ```
 $ python manage.py shell_plus
->>> new_tx = EconomicEvent.objects.filter(digital_currency_tx_state="new")
->>> external_tx = EconomicEvent.objects.filter(digital_currency_tx_state="external")
+>>> new_tx = FaircoinTransaction.objects.filter(tx_state="new")
+>>> external_tx = FaircoinTransaction.objects.filter(tx_state="external")
 ```
 
 # Workflows upgrading django version
