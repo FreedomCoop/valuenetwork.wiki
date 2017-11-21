@@ -9,6 +9,6 @@ http://bionics.it/posts/workflows-dataflow-not-task-deps
 
 [Process flow diagrams](https://en.wikipedia.org/wiki/Process_flow_diagram) usually specify the resources flowing between processes rather than just an arrow to the next or previous process. This is true even when the process flows are tightly coupled by physical pipes. It's not just process 1, process 2, process 3.
 
-![amine treating flows](https://commons.wikimedia.org/wiki/File:AmineTreating.png#/media/File:AmineTreating.png)
+![amine treating flows](https://upload.wikimedia.org/wikipedia/commons/f/f9/AmineTreating.png)
 
 See also [Recipes](https://github.com/FreedomCoop/valuenetwork/wiki/Recipes).
