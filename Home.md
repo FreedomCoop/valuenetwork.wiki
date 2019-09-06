@@ -1,6 +1,7 @@
 Welcome to the Freedom Coop OCP wiki!
 
-See the pages at the left for the wiki pages inherited from the original NRP software.  New pages linked below.
+The sidebar show pages inherited from the original NRP software.  
+Pages linked below are the newest:
 
 [System Test Guidelines](https://github.com/FreedomCoop/valuenetwork/wiki/System-Test-Scenario)
 
