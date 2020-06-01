@@ -1,6 +1,6 @@
 Welcome to the Open Collaborative Platform wiki!
 
-The sidebar show pages inherited from the original NRP software.  
+The sidebar show pages inherited from the original NRP software and miscellaneous worksheet or pages.  
 
 Pages linked below are the newest:
 
