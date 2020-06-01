@@ -1,7 +1,11 @@
 Welcome to the Freedom Coop OCP wiki!
 
 The sidebar show pages inherited from the original NRP software.  
+
 Pages linked below are the newest:
+
+[BotC - OCP History](https://board.net/p/botcocphistory)
+
 
 [System Test Guidelines](https://github.com/FreedomCoop/valuenetwork/wiki/System-Test-Scenario)
 
