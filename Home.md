@@ -4,15 +4,14 @@ The sidebar show pages inherited from the original NRP software.
 
 Pages linked below are the newest:
 
-[BotC - OCP History](https://board.net/p/botcocphistory)
+* 2020 [BotC - OCP History](https://github.com/FreedomCoop/valuenetwork/wiki/Bank-of-the-Commons---OCP-History)
 
+* [System Test Guidelines](https://github.com/FreedomCoop/valuenetwork/wiki/System-Test-Scenario)
 
-[System Test Guidelines](https://github.com/FreedomCoop/valuenetwork/wiki/System-Test-Scenario)
+* [Roadmap](https://github.com/FreedomCoop/valuenetwork/wiki/Roadmap)
 
-[Roadmap](https://github.com/FreedomCoop/valuenetwork/wiki/Roadmap)
+* [OCP User Manual](https://github.com/FreedomCoop/valuenetwork/wiki/Guide)
 
-[OCP User Manual](https://github.com/FreedomCoop/valuenetwork/wiki/Guide)
+* [How FairCoins work in OCP](https://github.com/FreedomCoop/valuenetwork/wiki/How-FairCoins-work-in-OCP)
 
-[How FairCoins work in OCP](https://github.com/FreedomCoop/valuenetwork/wiki/How-FairCoins-work-in-OCP)
-
-[Sysadmin workflows](https://github.com/FreedomCoop/valuenetwork/wiki/Sysadmin-workflows)
+* [Sysadmin workflows](https://github.com/FreedomCoop/valuenetwork/wiki/Sysadmin-workflows)
