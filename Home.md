@@ -4,7 +4,7 @@ The sidebar show pages inherited from the original NRP software.
 
 Pages linked below are the newest:
 
-* 2020 [BotC - OCP History](https://github.com/FreedomCoop/valuenetwork/wiki/Bank-of-the-Commons---OCP-History)
+* [BotC - OCP History](https://github.com/FreedomCoop/valuenetwork/wiki/Bank-of-the-Commons---OCP-History)
 
 * [System Test Guidelines](https://github.com/FreedomCoop/valuenetwork/wiki/System-Test-Scenario)
 
