@@ -69,24 +69,14 @@ To see the full notes in line 138 of the [pad of the Assembly](https://board.net
 * The 2nd of January 2019 is reported:
 “in the OCP development group, there are updates about the integration of freedomcoop membership in the same procedure than BotC and others memberships, which is the pending steps, to avoid problems between common members membership. It seems that this can be ready soon”
 
-Rama also comments that he will go to meet bumbum and will have more updates soon.
-
 * On March 25 2019, there is an announcement of collaboration between Bumbum and Rama related to OCP, [here](https://board.net/p/OCP-collaboration-announcement--bumbum-rama)
 
 * On the Assembly of 26 of march it's presented the report of the [0.9.9 OCP release](https://board.net/p/OCP_0.9.9_Release).
-
-* On April 30, 2019, Rama reports on OCP:
-
-“OCP is waiting for some tests before deploying the latest changes to production. These were delay due to the work on ledger application submission”
 
 * On May 28, 2019, bumbum appears in Assembly to comment on how he feels related to the low budget and pressure on OCP.
 
 * On July 30, 2019, during the assembly,  Moki comments:
 “In my talk today with @bumfresh we agreed to process with testing this week, so this feature will be working soon too. Together with this, it will come that when you crate account at wallet.bankofthecommons.coop you are creating the members.bankofthecommons.coop account and you can buy shares directly from your wallet. No need to create a wallet and then members.botc.coop account”
-
-* On September 24 2019 Assembly, rama comments:
-
-“regarding OCP, some might now I've withdrawn from collaborating with @bumfresh, and I won't go into details. but I'm sharing this update just for the record”
 
 * On October 29 2019 Assembly, bumbum add to the pad
 “BotC Wallet/OCP account automatisation is ready" which is related to the OCP side of the integration between wallet and OCP, that was agreed with Moki in previous months".
