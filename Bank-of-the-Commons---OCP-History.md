@@ -81,4 +81,3 @@ To see the full notes in line 138 of the [pad of the Assembly](https://board.net
 * On October 29 2019 Assembly, bumbum add to the pad
 “BotC Wallet/OCP account automatisation is ready" which is related to the OCP side of the integration between wallet and OCP, that was agreed with Moki in previous months".
 
-No more updates until on 31 march 2020 assembly Rama comments he wants to discuss OCP future and is added in the agenda of April. Since then we have been discussing it, on April and the intermediate May assembly, until today, May 26.
